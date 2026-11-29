@@ -1,6 +1,6 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-11-29T06:57:36.045283Z",
+  "updated_at": "2026-11-29T20:19:19.697034Z",
   "store": [
     {
       "category": "github_test",
@@ -211,7 +211,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "4f0a47bf687caa1ffe94b03ea7271059a1a7c2cbab3ad25271d2ac507eef5e43"
+              "sha256": "6853d900d5d73d5423c6cee2f911199f1cb1f35a299632988ad997256f53c69d"
             }
           ],
           "source_type": "forgejo",
@@ -226,7 +226,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": "ba4aa6821702944c49c678c1944f391af7bc650aecef74ff02a7917c3dade3f5"
+              "sha256": "ffd34d4365eb38cd8e563ce932b295ac59feae3280ee271c962949e504946c8f"
             }
           ],
           "source_type": "forgejo",
@@ -498,7 +498,7 @@
             {
               "filename": "elf-arsenal.elf",
               "url": "https://git.etawen.dev/soniciso/elf-arsenal/releases/download/v1.6.23/elf-arsenal.elf",
-              "sha256": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
+              "sha256": ""
             }
           ],
           "source_type": "forgejo",
