@@ -1,158 +1,7 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-11-30T07:43:30.519050Z",
+  "updated_at": "2026-12-01T01:41:44.522745Z",
   "store": [
-    {
-      "category": "github_test",
-      "subcategory": "github_test",
-      "apps": [
-        {
-          "name": "flycast",
-          "description": "Flycast is a multi-platform Sega Dreamcast, Naomi, Naomi 2, and Atomiswave emulator",
-          "version": "v2.7",
-          "release_notes": "## New features\r\n* Frame rate detection and pacing\r\n* Localization (fr, hu, jp, pt_BR, sv)\r\n* Multiscreen support for Airline Pilot, Sega Strike Fighter and Derby Owners Club\r\n* Improved modem emulation\r\n* improved DreamPicoPort and DreamPotato support by @RikkiGibson, @Tails86 and @nexus382\r\n* Android: Google Auto Backup support for VMU saves and non-volatile memory\r\n\r\n## Fixed Games\r\n* Airline Pilot (Naomi, multiscreen)\r\n* Cyber Troopers Virtual-On: Oratorio Tangram (JP, online features)\r\n* Derby Owners Club (new)\r\n* Dinosaur King (ZH, new)\r\n* DreamParaPara by @dakrk (new)\r\n* F355 Challenge (JP, online features)\r\n* Fish Life (new)\r\n* Love & Berry 3 (ZH, new)\r\n* NFL 2K1, NFL 2K2, NBA 2K1, NBA 2K2 (freeze)\r\n* Power Smash (online lag)\r\n* Rune Jade (online features)\r\n* Samba de Amigo (Naomi, inputs)\r\n* Sega Strike Fighter (Naomi, multiscreen)\r\n\r\n## New Contributors\r\n* @Windsurf7 made their first contribution in https://github.com/flyinghead/flycast/pull/2229\r\n* @Kyuyrii made their first contribution in https://github.com/flyinghead/flycast/pull/2236\r\n* @eadmaster made their first contribution in https://github.com/flyinghead/flycast/pull/2252\r\n* @PLCodingStuff made their first contribution in https://github.com/flyinghead/flycast/pull/2274\r\n* @marcgardent made their first contribution in https://github.com/flyinghead/flycast/pull/2318\r\n* @AurisDSP made their first contribution in https://github.com/flyinghead/flycast/pull/2333\r\n* @engdyn made their first contribution in https://github.com/flyinghead/flycast/pull/2383\r\n\r\n**Full Changelog**: https://github.com/flyinghead/flycast/compare/v2.6...v2.7",
-          "assets": [
-            {
-              "filename": "flycast-2.7.apk",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.apk",
-              "sha256": "1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00"
-            },
-            {
-              "filename": "flycast-2.7.appx",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.appx",
-              "sha256": "8b6f42e19577526366805c027afab2431af1a7aa71d7b068d9c7adb51441eae6"
-            },
-            {
-              "filename": "flycast-2.7.nro",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.nro",
-              "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678"
-            },
-            {
-              "filename": "flycast-macOS-2.7.zip",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-macOS-2.7.zip",
-              "sha256": "dbd59cb88f52a95ea4de90693bb4ac156530452d5457f2cc4f656fdfd242fc26"
-            },
-            {
-              "filename": "flycast-win64-2.7.zip",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-win64-2.7.zip",
-              "sha256": "7edf489ba6b3053703a18ce8233767eb71a2d89e4bda0421b312c2167a739161"
-            },
-            {
-              "filename": "flycast-x86_64-2.7.AppImage",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-x86_64-2.7.AppImage",
-              "sha256": "5b9f8a636a6acb8446bc78fe96650d8cb8233ac9f8ce69665dab3f39a1cbaae1"
-            }
-          ],
-          "source_type": "github",
-          "repo_url": "https://github.com/flyinghead/flycast"
-        },
-        {
-          "name": "flycast-dojo",
-          "description": "Flycast Dojo is a fork of Flycast, a multi-platform Sega Dreamcast, Naomi and Atomiswave emulator derived from Reicast, with a focus on netplay features and replay",
-          "version": "dojo-7.9",
-          "release_notes": "Automated release with builds for Windows, Linux, and macOS.\r\n\r\n**Full Changelog**: https://github.com/blueminder/flycast-dojo/compare/dojo-7.8...dojo-7.9",
-          "assets": [
-            {
-              "filename": "flycast-dojo-linux.zip",
-              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.9/flycast-dojo-linux.zip",
-              "sha256": "c7cae9767d8cc199dbc24cabb38978cb9bf4a6273165ca98bce06bcfae104a3d"
-            },
-            {
-              "filename": "flycast-dojo-mac.zip",
-              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.9/flycast-dojo-mac.zip",
-              "sha256": "5a9c5567442229fde3d27dd4961a36cb3bbfcf74525cb2d7c0c620236f039e8c"
-            },
-            {
-              "filename": "flycast-dojo-windows.zip",
-              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.9/flycast-dojo-windows.zip",
-              "sha256": "92cba733d93f883568c2f55eadd55858ce55e0806c4dd810f0e9c48a1c8c4295"
-            }
-          ],
-          "source_type": "github",
-          "repo_url": "https://github.com/blueminder/flycast-dojo"
-        },
-        {
-          "name": "duckstation",
-          "description": "DuckStation - PlayStation 1, aka. PSX Emulator",
-          "version": "latest",
-          "release_notes": "## Commits\r\n- 35a791fe8 dep/rcheevos: Bump to a1ba160\r\n- 4077754a6 FullscreenUI: Chain pending transition callbacks instead of running inline\r\n- fb6d3627e GameDB: Force recompiler ICache for Tomba!/Tombi!/Ore! Tomba\r\n- 0d7d4b7d9 Scripts: Add TIM texture replacement name generator\r\n- ea48b1cff GPUTextureCache: Hash reduced palette range from pal_min\r\n- 6d7977782 GPUTextureCache: Track fifth page of unaligned 8-bit palettes\r\n- f4e98e72d GPUTextureCache: Fix VRAM write splitting\r\n- 88c60c567 GPUTextureCache: Parse MaxVRAMWriteSplits as an integer in config.yaml\r\n- dbefb5471 GPUTextureCache: Don't merge VRAM writes that have already been drawn with\r\n- 2c8e8c1c4 GPUTextureCache: Fix RectDistance() for picking the closest draw rect\r\n- af7dda34a GPUTextureCache: Don't retry loading replacement images that failed to load\r\n- e647d0845 GPUTextureCache: Initialize palette fields when parsing C16 replacement names\r\n- 0beda20e8 GPUTextureCache: Only apply replacements once for writes spanning pages\r\n- e0999bbb6 GPUTextureCache: Fix TextureReplacementIndex comparison\r\n- d468343c1 GPUTextureCache: Fix argument order in missing alias file error\r\n- c9d1f5ca3 GPUTextureCache: Dump original pixels before local VRAM copies\r\n- eadb46105 SPU: Clock noise on quarter/eighth-period slots\r\n- 64629f2d1 SPU: Apply Phase bit in exponential decrease sweeps\r\n- 90cce7fef SPU: Don't set STATX busy during DMA writes\r\n- 970044fac SPU: Apply the first block's loop start on the key on header fetches\r\n- 39f081e1a SPU: Interleave RAM transfers with sample generation\r\n- e83373430 SPU: Write the DMA FIFO to RAM at 32 cycles/halfword\r\n- a88c6b20e CDROM: Don't apply read speedup while playing CD-DA\r\n- aed260488 GPU: Limit the polyline buffer to 1MB\r\n- a48eb6ca8 System: Calculate save state size from active configuration\r\n- 734dc4d78 System: Add Fast Forward While Loading option\r\n- 6615fcc44 System: Reload patches when the patches directory changes\r\n- 1798a8be0 VideoPresenter: Include user border overlay presets\r\n- 3ab1c7a67 Qt: Add global folder settings\r\n- fb278f1c0 Qt: Move folder open/reset actions into overflow menu\r\n- 43be44d27 Qt: Move physical drive and readahead options to Advanced\r\n- 524858ede Qt: Split RAM/VRAM size into separate rows\r\n- e270cf538 Qt: Support drag and drop in game list settings\r\n- 065890c6f Qt: Improve game list settings layout and help\r\n- 71adff4bb Qt: Add icons to settings window footer buttons\r\n- 24036a307 Qt: Fix recompiler icache option not disabling\r\n- 102fbc673 CPU/Recompiler: Add LoadArgRegWithConstant()\r\n- 228ca362d CPU/Recompiler: Fast forward VWaitIdleLoop\r\n- 8b2532e05 Qt: Rename unofficial achievements to unpromoted\r\n- edfec5e7e README: Update feature list\r\n- 6f6ddd772 Settings: Disable idle-loop fast forward in safe mode\r\n- 0207c6d17 D3D12Device: Defer all pipeline and dynamic state to draw/dispatch time\r\n- 3d8f00a39 VulkanDevice: Defer graphics state until first graphics pipeline bind\r\n- e64403520 VulkanDevice: Defer all pipeline and dynamic state to draw/dispatch time\r\n- adf3d019e VulkanDevice: Enumerate validation layer extensions for debug instances\r\n- 43e017f56 VulkanDevice: Fix incorrect mask for default layout\r\n- 8a545fbe9 dep/rcheevos: Remove unused file\r\n- c5a755cfc Achievements: More unofficial -> unpromoted changes\r\n- 334fdbfe2 GameList: Add missing vector include\r\n- b7254cbb9 GPUDevice: Fix typo in texture format table\r\n- cd3b0c3f7 Android: Update translation strings\r\n- e39940aca Data: Remove now-unused cover placeholder\r\n- ccaf22207 Scripts: Remove AppStream metainfo from AppImage\r\n- d713f2f05 Qt: Highlight controller image part on binding hover/focus\r\n- ce8721b29 Qt: Add binding layouts for JogCon, DDGo and Popn controllers\r\n- a294f5661 GameList: Don't reference save callback from cover requests\r\n- 2af44e182 HTTPDownloader: Don't hold lock while waiting for requests\r\n- 3a49cb973 FullscreenUI: Create dialogs dynamically on a stack\r\n- 6384ada28 FullscreenUI: Replace fixed popup dialogs with callbacks\r\n- 108cc75ad InputManager: Play macros as sequences of binds and waits\r\n- 5e572bcc1 InputManager: Add macro recording, mapping input events to pad binds\r\n- bd32988f9 Qt: Edit and record macro sequences\r\n- a371a0dd1 Qt: Drop presses for held keys on Windows and Linux\r\n- f25bdda80 Qt: Enable XKB detectable auto-repeat on X11\r\n- 263942a91 Qt: Add icons to controller settings footer buttons\r\n- 2f8508ad5 Qt: Improve the macro editor UI\r\n- 2fdf34a43 README: Update feature list\r\n- e2810577c LRUCache: Add optional weight-based eviction\r\n- 817991033 ImGuiManager: Consume texture updates after uploading\r\n- 20462d571 FullscreenUI: Render generated artwork to cached textures\r\n- e432fa8ea FullscreenUI: Limit texture cache by VRAM usage\r\n- 501848d26 Spanish (Spain) Translation Update 2026/11/22 (#3831)\r\n- a4a133fc2 ImGuiManager: Add PushNearestSampler()/PopNearestSampler()\r\n- cf27de080 FullscreenUI: Restore nav cursor after closing dialogs\r\n- 8b7ed4eef FullscreenUI: Add horizontal drag/fling\r\n- aa2109fe4 FullscreenUI: Add page header, segmented control and text style widgets\r\n- 147443725 FullscreenUI: Use page header in game list\r\n- 0cd011bba FullscreenUI: Add carousel game list view\r\n- 94f3ed89b FullscreenUI: Rework game list header\r\n- 8f24932a4 FullscreenUI: Draw small game icons with nearest filtering\r\n- b78a4147d FullscreenUI: Set blur/nearest callbacks after drawing\r\n- 11dec2c30 FullscreenUI: Fix order of options in game list settings\r\n- 9bfbaa29a FullscreenUI: Make search box expandable\r\n- 48ded08f2 Misc: Replace ENABLE_X11/ENABLE_WAYLAND with __linux__\r\n- 786deb897 Data: Update SDL game controller database\r\n- 43531c09f Host: Fix incorrect condition in relative time format\r\n- 0403d3c45 Update duckstation-qt_es.ts (#3833)\r\n- bdd45d2d9 Misc: Drop LoongArch64 support\r\n- 0c9a40334 CI: Switch to non-deprecated Windows image\r\n- 2de83b8a9 CI: Switch to XCode 27 MacOS image\r\n- b1571db5c Deps: Update to 20261125\r\n- d60127b90 Android: Update translation strings\r\n- 2c79bd36a Qt: Fix crash when resetting settings",
-          "assets": [
-            {
-              "filename": "DuckStation-arm64.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-arm64.AppImage",
-              "sha256": "3cd9e8465a6979e98eea69f5c512d4764b9f1f9d8cc58422665eede4b0a3e045"
-            },
-            {
-              "filename": "DuckStation-armhf.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-armhf.AppImage",
-              "sha256": "00a7fc8ec97885ce37a612fdd21f4c4f5506e1db2c1b3eb80012b66e2ed02f89"
-            },
-            {
-              "filename": "duckstation-mac-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-mac-release.zip",
-              "sha256": "f8eab1682fecc5dc0bc0240f955799efb9471d4537b3a78a08eb04ad2fe75c84"
-            },
-            {
-              "filename": "duckstation-windows-arm64-installer.exe",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-installer.exe",
-              "sha256": "ade12c8fd42c54c1addb9bcf00e9f89138b77c2f29fce6661228dd83cdb2a44e"
-            },
-            {
-              "filename": "duckstation-windows-arm64-release-symbols.7z",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release-symbols.7z",
-              "sha256": "20c10a29a2977ff5e3c0a3849daede6a8504e0851bb0842619462d4bf7d4715a"
-            },
-            {
-              "filename": "duckstation-windows-arm64-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release.zip",
-              "sha256": "bde8bf32369e8fe6f5a7349a2fce2f180e16c71d41834a675a175819eb1dea69"
-            },
-            {
-              "filename": "duckstation-windows-x64-installer.exe",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-installer.exe",
-              "sha256": "d57c56af0f76562995abe6caaf22a54215b70b5808f9cd3969f62c4574718ef5"
-            },
-            {
-              "filename": "duckstation-windows-x64-release-symbols.7z",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release-symbols.7z",
-              "sha256": "839fb6aafd51e8c7f435c63ce0f764bd8920dad2d1db956bc1e033341b2e8777"
-            },
-            {
-              "filename": "duckstation-windows-x64-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
-              "sha256": "b8cdcdd1dda67dd16e1d040b42a99a48e23b67aff46e791be7805b3bdcb0fb07"
-            },
-            {
-              "filename": "duckstation-windows-x64-sse2-installer.exe",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-installer.exe",
-              "sha256": "ec39da9710aa18853f9d4cffde3bcc87d38b315650cfc265427e26b820d89d3b"
-            },
-            {
-              "filename": "duckstation-windows-x64-sse2-release-symbols.7z",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release-symbols.7z",
-              "sha256": "3df942e812e9e3dc20ba39fe345dfa754fc059f34362716c6941818f22785e3b"
-            },
-            {
-              "filename": "duckstation-windows-x64-sse2-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release.zip",
-              "sha256": "561d46962923c461dbabb8e324733aeecc3a728a0f169ce5b121894d77213c5a"
-            },
-            {
-              "filename": "DuckStation-x64-SSE2.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64-SSE2.AppImage",
-              "sha256": "0107ae4cfc47333593d47055373b9fedc2899c799133b857e677649aade72a81"
-            },
-            {
-              "filename": "DuckStation-x64.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64.AppImage",
-              "sha256": "c1366ee5933d80a9df7ec337bf023da6ebaf92518b65df8a76c0dcc177b17a82"
-            }
-          ],
-          "source_type": "github",
-          "repo_url": "https://github.com/stenzek/duckstation"
-        }
-      ]
-    },
     {
       "category": "Switch-Emu",
       "subcategory": "Switch-Emu",
@@ -211,7 +60,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "907cf08578266695390243cc1372b41419b0f2d2b675072b790442660ec9c44f"
+              "sha256": "431afc666a6d91a19956420cba1f0028305b1e908eead121328a0d7607623a2f"
             }
           ],
           "source_type": "forgejo",
@@ -226,7 +75,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": "e2886d73928061ce587dd620063b5ed4119f31f4d01c15223c7e9ae7a4aedff4"
+              "sha256": "4d47486aa8cebd2e5edd6d024618a45822af3112a51f7797f92a8ed6609c493b"
             }
           ],
           "source_type": "forgejo",
@@ -435,49 +284,170 @@
       ]
     },
     {
+      "category": "github_test",
+      "subcategory": "github_test",
+      "apps": [
+        {
+          "name": "flycast",
+          "description": "Flycast is a multi-platform Sega Dreamcast, Naomi, Naomi 2, and Atomiswave emulator",
+          "version": "v2.7",
+          "release_notes": "## New features\r\n* Frame rate detection and pacing\r\n* Localization (fr, hu, jp, pt_BR, sv)\r\n* Multiscreen support for Airline Pilot, Sega Strike Fighter and Derby Owners Club\r\n* Improved modem emulation\r\n* improved DreamPicoPort and DreamPotato support by @RikkiGibson, @Tails86 and @nexus382\r\n* Android: Google Auto Backup support for VMU saves and non-volatile memory\r\n\r\n## Fixed Games\r\n* Airline Pilot (Naomi, multiscreen)\r\n* Cyber Troopers Virtual-On: Oratorio Tangram (JP, online features)\r\n* Derby Owners Club (new)\r\n* Dinosaur King (ZH, new)\r\n* DreamParaPara by @dakrk (new)\r\n* F355 Challenge (JP, online features)\r\n* Fish Life (new)\r\n* Love & Berry 3 (ZH, new)\r\n* NFL 2K1, NFL 2K2, NBA 2K1, NBA 2K2 (freeze)\r\n* Power Smash (online lag)\r\n* Rune Jade (online features)\r\n* Samba de Amigo (Naomi, inputs)\r\n* Sega Strike Fighter (Naomi, multiscreen)\r\n\r\n## New Contributors\r\n* @Windsurf7 made their first contribution in https://github.com/flyinghead/flycast/pull/2229\r\n* @Kyuyrii made their first contribution in https://github.com/flyinghead/flycast/pull/2236\r\n* @eadmaster made their first contribution in https://github.com/flyinghead/flycast/pull/2252\r\n* @PLCodingStuff made their first contribution in https://github.com/flyinghead/flycast/pull/2274\r\n* @marcgardent made their first contribution in https://github.com/flyinghead/flycast/pull/2318\r\n* @AurisDSP made their first contribution in https://github.com/flyinghead/flycast/pull/2333\r\n* @engdyn made their first contribution in https://github.com/flyinghead/flycast/pull/2383\r\n\r\n**Full Changelog**: https://github.com/flyinghead/flycast/compare/v2.6...v2.7",
+          "assets": [
+            {
+              "filename": "flycast-2.7.apk",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.apk",
+              "sha256": "1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00"
+            },
+            {
+              "filename": "flycast-2.7.appx",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.appx",
+              "sha256": "8b6f42e19577526366805c027afab2431af1a7aa71d7b068d9c7adb51441eae6"
+            },
+            {
+              "filename": "flycast-2.7.nro",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.nro",
+              "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678"
+            },
+            {
+              "filename": "flycast-macOS-2.7.zip",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-macOS-2.7.zip",
+              "sha256": "dbd59cb88f52a95ea4de90693bb4ac156530452d5457f2cc4f656fdfd242fc26"
+            },
+            {
+              "filename": "flycast-win64-2.7.zip",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-win64-2.7.zip",
+              "sha256": "7edf489ba6b3053703a18ce8233767eb71a2d89e4bda0421b312c2167a739161"
+            },
+            {
+              "filename": "flycast-x86_64-2.7.AppImage",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-x86_64-2.7.AppImage",
+              "sha256": "5b9f8a636a6acb8446bc78fe96650d8cb8233ac9f8ce69665dab3f39a1cbaae1"
+            }
+          ],
+          "source_type": "github",
+          "repo_url": "https://github.com/flyinghead/flycast"
+        },
+        {
+          "name": "flycast-dojo",
+          "description": "Flycast Dojo is a fork of Flycast, a multi-platform Sega Dreamcast, Naomi and Atomiswave emulator derived from Reicast, with a focus on netplay features and replay",
+          "version": "dojo-7.9",
+          "release_notes": "Automated release with builds for Windows, Linux, and macOS.\r\n\r\n**Full Changelog**: https://github.com/blueminder/flycast-dojo/compare/dojo-7.8...dojo-7.9",
+          "assets": [
+            {
+              "filename": "flycast-dojo-linux.zip",
+              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.9/flycast-dojo-linux.zip",
+              "sha256": "c7cae9767d8cc199dbc24cabb38978cb9bf4a6273165ca98bce06bcfae104a3d"
+            },
+            {
+              "filename": "flycast-dojo-mac.zip",
+              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.9/flycast-dojo-mac.zip",
+              "sha256": "5a9c5567442229fde3d27dd4961a36cb3bbfcf74525cb2d7c0c620236f039e8c"
+            },
+            {
+              "filename": "flycast-dojo-windows.zip",
+              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.9/flycast-dojo-windows.zip",
+              "sha256": "92cba733d93f883568c2f55eadd55858ce55e0806c4dd810f0e9c48a1c8c4295"
+            }
+          ],
+          "source_type": "github",
+          "repo_url": "https://github.com/blueminder/flycast-dojo"
+        },
+        {
+          "name": "duckstation",
+          "description": "DuckStation - PlayStation 1, aka. PSX Emulator",
+          "version": "latest",
+          "release_notes": "## Commits\r\n- 35a791fe8 dep/rcheevos: Bump to a1ba160\r\n- 4077754a6 FullscreenUI: Chain pending transition callbacks instead of running inline\r\n- fb6d3627e GameDB: Force recompiler ICache for Tomba!/Tombi!/Ore! Tomba\r\n- 0d7d4b7d9 Scripts: Add TIM texture replacement name generator\r\n- ea48b1cff GPUTextureCache: Hash reduced palette range from pal_min\r\n- 6d7977782 GPUTextureCache: Track fifth page of unaligned 8-bit palettes\r\n- f4e98e72d GPUTextureCache: Fix VRAM write splitting\r\n- 88c60c567 GPUTextureCache: Parse MaxVRAMWriteSplits as an integer in config.yaml\r\n- dbefb5471 GPUTextureCache: Don't merge VRAM writes that have already been drawn with\r\n- 2c8e8c1c4 GPUTextureCache: Fix RectDistance() for picking the closest draw rect\r\n- af7dda34a GPUTextureCache: Don't retry loading replacement images that failed to load\r\n- e647d0845 GPUTextureCache: Initialize palette fields when parsing C16 replacement names\r\n- 0beda20e8 GPUTextureCache: Only apply replacements once for writes spanning pages\r\n- e0999bbb6 GPUTextureCache: Fix TextureReplacementIndex comparison\r\n- d468343c1 GPUTextureCache: Fix argument order in missing alias file error\r\n- c9d1f5ca3 GPUTextureCache: Dump original pixels before local VRAM copies\r\n- eadb46105 SPU: Clock noise on quarter/eighth-period slots\r\n- 64629f2d1 SPU: Apply Phase bit in exponential decrease sweeps\r\n- 90cce7fef SPU: Don't set STATX busy during DMA writes\r\n- 970044fac SPU: Apply the first block's loop start on the key on header fetches\r\n- 39f081e1a SPU: Interleave RAM transfers with sample generation\r\n- e83373430 SPU: Write the DMA FIFO to RAM at 32 cycles/halfword\r\n- a88c6b20e CDROM: Don't apply read speedup while playing CD-DA\r\n- aed260488 GPU: Limit the polyline buffer to 1MB\r\n- a48eb6ca8 System: Calculate save state size from active configuration\r\n- 734dc4d78 System: Add Fast Forward While Loading option\r\n- 6615fcc44 System: Reload patches when the patches directory changes\r\n- 1798a8be0 VideoPresenter: Include user border overlay presets\r\n- 3ab1c7a67 Qt: Add global folder settings\r\n- fb278f1c0 Qt: Move folder open/reset actions into overflow menu\r\n- 43be44d27 Qt: Move physical drive and readahead options to Advanced\r\n- 524858ede Qt: Split RAM/VRAM size into separate rows\r\n- e270cf538 Qt: Support drag and drop in game list settings\r\n- 065890c6f Qt: Improve game list settings layout and help\r\n- 71adff4bb Qt: Add icons to settings window footer buttons\r\n- 24036a307 Qt: Fix recompiler icache option not disabling\r\n- 102fbc673 CPU/Recompiler: Add LoadArgRegWithConstant()\r\n- 228ca362d CPU/Recompiler: Fast forward VWaitIdleLoop\r\n- 8b2532e05 Qt: Rename unofficial achievements to unpromoted\r\n- edfec5e7e README: Update feature list\r\n- 6f6ddd772 Settings: Disable idle-loop fast forward in safe mode\r\n- 0207c6d17 D3D12Device: Defer all pipeline and dynamic state to draw/dispatch time\r\n- 3d8f00a39 VulkanDevice: Defer graphics state until first graphics pipeline bind\r\n- e64403520 VulkanDevice: Defer all pipeline and dynamic state to draw/dispatch time\r\n- adf3d019e VulkanDevice: Enumerate validation layer extensions for debug instances\r\n- 43e017f56 VulkanDevice: Fix incorrect mask for default layout\r\n- 8a545fbe9 dep/rcheevos: Remove unused file\r\n- c5a755cfc Achievements: More unofficial -> unpromoted changes\r\n- 334fdbfe2 GameList: Add missing vector include\r\n- b7254cbb9 GPUDevice: Fix typo in texture format table\r\n- cd3b0c3f7 Android: Update translation strings\r\n- e39940aca Data: Remove now-unused cover placeholder\r\n- ccaf22207 Scripts: Remove AppStream metainfo from AppImage\r\n- d713f2f05 Qt: Highlight controller image part on binding hover/focus\r\n- ce8721b29 Qt: Add binding layouts for JogCon, DDGo and Popn controllers\r\n- a294f5661 GameList: Don't reference save callback from cover requests\r\n- 2af44e182 HTTPDownloader: Don't hold lock while waiting for requests\r\n- 3a49cb973 FullscreenUI: Create dialogs dynamically on a stack\r\n- 6384ada28 FullscreenUI: Replace fixed popup dialogs with callbacks\r\n- 108cc75ad InputManager: Play macros as sequences of binds and waits\r\n- 5e572bcc1 InputManager: Add macro recording, mapping input events to pad binds\r\n- bd32988f9 Qt: Edit and record macro sequences\r\n- a371a0dd1 Qt: Drop presses for held keys on Windows and Linux\r\n- f25bdda80 Qt: Enable XKB detectable auto-repeat on X11\r\n- 263942a91 Qt: Add icons to controller settings footer buttons\r\n- 2f8508ad5 Qt: Improve the macro editor UI\r\n- 2fdf34a43 README: Update feature list\r\n- e2810577c LRUCache: Add optional weight-based eviction\r\n- 817991033 ImGuiManager: Consume texture updates after uploading\r\n- 20462d571 FullscreenUI: Render generated artwork to cached textures\r\n- e432fa8ea FullscreenUI: Limit texture cache by VRAM usage\r\n- 501848d26 Spanish (Spain) Translation Update 2026/11/22 (#3831)\r\n- a4a133fc2 ImGuiManager: Add PushNearestSampler()/PopNearestSampler()\r\n- cf27de080 FullscreenUI: Restore nav cursor after closing dialogs\r\n- 8b7ed4eef FullscreenUI: Add horizontal drag/fling\r\n- aa2109fe4 FullscreenUI: Add page header, segmented control and text style widgets\r\n- 147443725 FullscreenUI: Use page header in game list\r\n- 0cd011bba FullscreenUI: Add carousel game list view\r\n- 94f3ed89b FullscreenUI: Rework game list header\r\n- 8f24932a4 FullscreenUI: Draw small game icons with nearest filtering\r\n- b78a4147d FullscreenUI: Set blur/nearest callbacks after drawing\r\n- 11dec2c30 FullscreenUI: Fix order of options in game list settings\r\n- 9bfbaa29a FullscreenUI: Make search box expandable\r\n- 48ded08f2 Misc: Replace ENABLE_X11/ENABLE_WAYLAND with __linux__\r\n- 786deb897 Data: Update SDL game controller database\r\n- 43531c09f Host: Fix incorrect condition in relative time format\r\n- 0403d3c45 Update duckstation-qt_es.ts (#3833)\r\n- bdd45d2d9 Misc: Drop LoongArch64 support\r\n- 0c9a40334 CI: Switch to non-deprecated Windows image\r\n- 2de83b8a9 CI: Switch to XCode 27 MacOS image\r\n- b1571db5c Deps: Update to 20261125\r\n- d60127b90 Android: Update translation strings\r\n- 2c79bd36a Qt: Fix crash when resetting settings",
+          "assets": [
+            {
+              "filename": "DuckStation-arm64.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-arm64.AppImage",
+              "sha256": "3cd9e8465a6979e98eea69f5c512d4764b9f1f9d8cc58422665eede4b0a3e045"
+            },
+            {
+              "filename": "DuckStation-armhf.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-armhf.AppImage",
+              "sha256": "00a7fc8ec97885ce37a612fdd21f4c4f5506e1db2c1b3eb80012b66e2ed02f89"
+            },
+            {
+              "filename": "duckstation-mac-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-mac-release.zip",
+              "sha256": "f8eab1682fecc5dc0bc0240f955799efb9471d4537b3a78a08eb04ad2fe75c84"
+            },
+            {
+              "filename": "duckstation-windows-arm64-installer.exe",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-installer.exe",
+              "sha256": "ade12c8fd42c54c1addb9bcf00e9f89138b77c2f29fce6661228dd83cdb2a44e"
+            },
+            {
+              "filename": "duckstation-windows-arm64-release-symbols.7z",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release-symbols.7z",
+              "sha256": "20c10a29a2977ff5e3c0a3849daede6a8504e0851bb0842619462d4bf7d4715a"
+            },
+            {
+              "filename": "duckstation-windows-arm64-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release.zip",
+              "sha256": "bde8bf32369e8fe6f5a7349a2fce2f180e16c71d41834a675a175819eb1dea69"
+            },
+            {
+              "filename": "duckstation-windows-x64-installer.exe",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-installer.exe",
+              "sha256": "d57c56af0f76562995abe6caaf22a54215b70b5808f9cd3969f62c4574718ef5"
+            },
+            {
+              "filename": "duckstation-windows-x64-release-symbols.7z",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release-symbols.7z",
+              "sha256": "839fb6aafd51e8c7f435c63ce0f764bd8920dad2d1db956bc1e033341b2e8777"
+            },
+            {
+              "filename": "duckstation-windows-x64-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
+              "sha256": "b8cdcdd1dda67dd16e1d040b42a99a48e23b67aff46e791be7805b3bdcb0fb07"
+            },
+            {
+              "filename": "duckstation-windows-x64-sse2-installer.exe",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-installer.exe",
+              "sha256": "ec39da9710aa18853f9d4cffde3bcc87d38b315650cfc265427e26b820d89d3b"
+            },
+            {
+              "filename": "duckstation-windows-x64-sse2-release-symbols.7z",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release-symbols.7z",
+              "sha256": "3df942e812e9e3dc20ba39fe345dfa754fc059f34362716c6941818f22785e3b"
+            },
+            {
+              "filename": "duckstation-windows-x64-sse2-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release.zip",
+              "sha256": "561d46962923c461dbabb8e324733aeecc3a728a0f169ce5b121894d77213c5a"
+            },
+            {
+              "filename": "DuckStation-x64-SSE2.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64-SSE2.AppImage",
+              "sha256": "0107ae4cfc47333593d47055373b9fedc2899c799133b857e677649aade72a81"
+            },
+            {
+              "filename": "DuckStation-x64.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64.AppImage",
+              "sha256": "c1366ee5933d80a9df7ec337bf023da6ebaf92518b65df8a76c0dcc177b17a82"
+            }
+          ],
+          "source_type": "github",
+          "repo_url": "https://github.com/stenzek/duckstation"
+        }
+      ]
+    },
+    {
       "category": "gitlab_test",
       "subcategory": "gitlab_test",
       "apps": [
         {
           "name": "emulationstation-de",
           "description": "ES-DE",
-          "version": "v3.5.0",
-          "release_notes": "## Version 3.5.0 / 3.5.0-65\n\n**Release date:** 2026-09-30\n\n### Release overview\n\nThis release improves the use of dual-screen Android devices by introducing per-system and per-game settings for which screen to launch games on. There's a new submenu in the Other settings menu to toggle this per system, and additionally the metadata editor can be used to set this per game.\n\nThere's also a new option for running browsing custom events as non-blocking which in practice means that there will be much less stuttering and latency when navigating systems and gamelists when for example using the ES-DE Companion App on Android. This could however cause issues in some rare cases like file locking problems on Windows or race conditions under certain circumstances, so disabling \"Run browsing events as non-blocking\" in the Other settings menu reverts to the old sequential behavior.\n\nAlso on Android is now the ability to query RetroArch for installed cores, which means it prevents RetroArch from being launched if the core is not installed. This eliminates the dreaded RetroArch black screen when attempting to run a core that has not been installed. As the feature is currently experimental it needs to be enabled via \"Query installed RetroArch cores (Experimental)\" in the Other settings menu. It will be enabled by default in the future if it proves to not cause any adverse side effects on specific devices (i.e. it needs mass testing first).\n\nAnother Android-specific feature is that ES-DE now supports the recent Google Play store release of RetroArch, which relies on the Storage Access Framework (SAF) as it's missing proper storage access permissions due to Play store policies. We strongly recommend to not use this release and instead download a build from the RetroArch website, but if you still want to use it you can enable the new menu option \"Use RetroArch in SAF mode (Not recommended)\" in the Other settings menu to make game launching work. Enabling this option while not using RetroArch in SAF mode will however completely break game launching as the launch commands are different.\n\nAs for cross-platform changes there are a couple of new theme engine features, which will open up new creative possibilities for theme creators. There is also support for scraping videos from TheGamesDB and Czech translations have been added.\n\nIn addition to the above there's support for a huge amount of new emulators across all operating systems, and on Android two new systems have been enabled, \"Sony PlayStation 4 (ps4)\" and \"Atari Jaguar CD (atarijaguarcd)\". For Linux on ARM two new systems have also been enabled, those being \"Sony PlayStation Vita (psvita)\" and \"Nintendo Wii U (wiiu)\".\n\nUnder the hood there have been a number of modernizations by upgrading to newer dependency libraries, and some bugs have been fixed too. See below for all details.\n\n### Detailed list of changes\n\n* (Android) Added per-system and per-game configuration for launching games on the other screen on dual-screen devices\n* (Android) Added experimental support for querying on game launch whether the RetroArch core is installed (needs to be enabled via a menu option)\n* (Android) Added the menu option \"Use RetroArch in SAF mode (Not recommended)\" as well as the corresponding SAF-specific systems configuration file\n* Added support for scraping videos using TheGamesDB\n* Added a \"Run browsing events as non-blocking\" menu option to greatly reduce latency for browsing event scripts\n* Added translations for Czech (cs_CZ)\n* Added a \"Y\" button shortcut to the game importer selection screen\n* Added a SplashScreenProgressBarColor option that can be manually set in es_settings.xml to customize the splash screen progress bar color\n* Added mediaviewer-start and mediaviewer-end custom events\n* Added \"itemLinearScale\" and \"itemLinearSpacing\" properties to the carousel element\n* Added a \"scaleFactor\" property to the image element to allow for lower-resolution SVG rasterization\n* Added a \"scaleFactor\" property to the animation element to allow for lower-resolution Lottie animation rasterization\n* Added support for \"customCollectionNameGrouped\" and \"customCollectionNameGames\" values to the text element metadata property\n* (Linux) Added support for parsing the Path key in .desktop shortcut files\n* Changed the ScreenScraper platform ID for the j2me system to scrape J2ME instead of Android\n* Added the PCEE2 RetroArch core as the default emulator for the ps2 system\n* Added the AppleWin RetroArch core as the default emulator for the apple2 system\n* Added the Cemu RetroArch core as an alternative emulator for the wiiu system\n* Added the MesenCE RetroArch core as an alternative emulator for the famicom, fds, gamegear, gb, gba, gbc, mark3, mastersystem and nes systems\n* Added the MesenCE RetroArch core as an alternative emulator for the pcengine, pcenginecd, satellaview, sfc, sgb, snes and snesna system\n* Added the MesenCE RetroArch core as an alternative emulator for the supergrafx, tg16, tg-cd, wonderswan and wonderswancolor systems\n* Added the Hatari 2014 RetroArch core as an alternative emulator for the atarist system\n* Added the RustyNES RetroArch core as an alternative emulator for the famicom, fds and nes systems\n* Added the BlastEm RetroArch core as an alternative emulator for the colecovision, gamegear, mark3, mastersystem, megacd and megacdjp systems\n* Added the BlastEm RetroArch core as an alternative emulator for the sega32x, sega32xjp, sega32xna, segacd and sg-1000 systems\n* Added BlastEm standalone as an alternative emulator for the colecovision, gamegear, mark3, mastersystem, megacd and megacdjp systems on Linux, macOS and Windows\n* Added BlastEm standalone as an alternative emulator for the sega32x, sega32xjp, sega32xna, segacd and sg-1000 systems on Linux, macOS and Windows\n* Added the IroGB RetroArch core as an alternative emulator for the gb and gbc systems\n* Added the Tia RetroArch core as an alternative emulator for the atari2600 system\n* Added the Geolith RetroArch core as an alternative emulator for the neogeocd and neogeocdjp systems\n* Added the MAME - Current RetroArch core as an alternative emulator for the neogeo system\n* Added the HBMAME RetroArch core as an alternative emulator for the arcade and mame systems\n* Added Emulicious standalone as an alternative emulator for the gamegear, gb, gbc, mark3, mastersystem, msx, msx1 and msx2 systems on Linux and Windows\n* Added SUPER ZSNES standalone as an alternative emulator for the sfc, snes and snesna systems on Linux, macOS and Windows\n* Added PCSX2x6 standalone as an alternative emulator for the arcade, consolearcade and mame systems on Linux, macOS and Windows\n* Added Hypseus [Singe ZLUA] standalone as an alternative emulator for the daphne and laserdisc systems on Linux, macOS and Windows\n* Added Linux Loader standalone as an alternative emulator for the arcade, mame and pcarcade systems on Linux and Windows\n* Added Play! Arcade standalone as an alternative emulator for the arcade and mame systems on Linux, macOS and Windows\n* Added GroovyMAME standalone as an alternative emulator for the arcade and mame systems on Linux and Windows\n* Added veesem standalone as an alternative emulator for the vsmile system on Linux and Windows\n* Added the Virtual Jaguar RetroArch core as the default emulator for the atarijaguarcd system on Linux and Windows\n* Added the Supermodel RetroArch core as the default emulator for the model3 system\n* Added the Supermodel RetroArch core as an alternative emulator for the arcade and mame systems\n* Added the Amiberry RetroArch core as an alternative emulator for the amiga, amiga1200, amiga600, amigacd32 and cdtv systems\n* Removed the --autoload flag from Amiberry standalone for the amiga, amiga1200 and amiga600 systems on Linux and macOS\n* Added an %INJECT% variable for Amiberry standalone for the amiga, amiga1200, amiga600, amigacd32 and cdtv systems on Linux and macOS\n* (Android) Added support for the Sony PlayStation 4 (ps4) system using the BachataS4 emulator\n* (Android) Added support for the Atari Jaguar CD (atarijaguarcd) system using the Virtual Jaguar RetroArch core\n* (Android) Added WinNative standalone as an alternative emulator for the epic, pcarcade, steam, type-x and windows systems\n* (Android) Added the LRPS2 RetroArch core as an alternative emulator for the ps2 system\n* (Android) Added NetherSX2, NetherSX2-Turnip and NetherSX2-Turnip Classic standalone as alternative emulators for the ps2 system\n* (Android) Added find rule entries for the new package names for ARMSX2 Refresh (Play store and GitHub releases)\n* (Android) Added ARMSX1 standalone as an alternative emulator for the psx system\n* (Android) Added ARMSX3 Game Serial and ARMSX3 Directory or ISO standalone as alternative emulators for the consolearcade and ps3 systems\n* (Android) Added EmuCoreC Directory or ISO standalone as an alternative emulator for the consolearcade and ps3 systems\n* (Android) Added Starboard standalone as an alternative emulator for the ports system\n* (Android) Added SUPER3 standalone as an alternative emulator for the arcade and mame systems\n* (Android) Added MAME4droid Current [Software list] standalone as an alternative emulator for the apple2gs system\n* (Android) Added EmuCoreX standalone as an alternative emulator for the ps2 system\n* (Android) Added the BlastEm RetroArch core as an alternative emulator for the genesis, megadrive and megadrivejp systems\n* (Android) Added the Citra 2018 RetroArch core as an alternative emulator for the n3ds system\n* (Android) Added EmuCoreV standalone as an alternative emulator for the psvita system\n* (Android) Added WatermelonDS standalone as an alternative emulator for the nds system\n* (Android) Added SeedlessDS standalone as an alternative emulator for the nds system\n* (Android) Added D.Smile standalone as an alternative emulator for the vsmile system\n* (Android) Added XenDroid standalone as an alternative emulator for the xbox360 system\n* (Android) Added Xenra standalone as an alternative emulator for the xbox and xbox360 systems\n* (Android) Added \"Native port\" as an alternative emulator for the ports system\n* (Android) Added the .desktop file extension to the epic and steam systems\n* (Android) Added the .app and .port file extensions to the ports system\n* (Android) Added import rules for the ports system\n* (Android) Added GameNative Amazon standalone as an alternative emulator for the windows system\n* (Android) Added the .amazon file extension to the windows system\n* (Android) Added a find rule entry for yet another package name for GameHub Lite\n* (Android) Added find rule entries for the Ludashi fork of Winlator to Winlator Cmod\n* (Linux) Added ~/AppImages/ as an additional search path for all AppImages\n* (Linux) Added the FS-UAE RetroArch core as an alternative emulator for the amiga, amiga1200 and amiga600 systems\n* (Linux) Added Missingno standalone as an alternative emulator for the atari2600, gb and gbc systems\n* (Linux) Added sm2-emu standalone as an alternative emulator for the arcade, mame and model2 systems\n* (Linux) Added support for the pkgforge-dev AppImage release of Supermodel\n* (Linux) Changed the AppImage find rule entries for PCSX2 to avoid collisions with PCSX2x6\n* (Linux) Added support for the Flatpak release of Eden\n* (Linux) Added support for the Flatpak release of Amiberry\n* (Linux) Added support for the Flatpak release of BigPEmu\n* (Linux ARM) Added support for the Sony PlayStation Vita (psvita) system using the Vita3K emulator\n* (Linux ARM) Added support for the Nintendo Wii U (wiiu) system using the Cemu emulator\n* (Linux ARM) Added ARMSX2 standalone as an alternative emulator for the ps2 system\n* (Linux ARM) Added BlastEm standalone as an alternative emulator for the genesis, megadrive and megadrivejp systems\n* (Linux ARM) Added Play! standalone as an alternative emulator for the ps2 system\n* (Linux ARM) Added Play! Arcade standalone and Play! Disc standalone as alternative emulators for the consolearcade system\n* (Linux ARM) Added support for the pkgforge-dev AppImage release of Dolphin\n* (Linux ARM) Added the .arcadedef file extension to the arcade and mame systems\n* (Linux ARM) Removed all RetroArch cores that are not built by the RetroArch project\n* (macOS) Added support for the Atari Jaguar CD (atarijaguarcd) system using the Virtual Jaguar RetroArch core\n* (macOS) Added the LRPS2 RetroArch core as an alternative emulator for the ps2 system\n* (macOS) Added the Citra and Citra 2018 RetroArch cores as alternative emulators for the n3ds system\n* (macOS) Added ARMSX2 standalone as an alternative emulator for the ps2 system\n* (macOS) Added BlastEm standalone as an alternative emulator for the genesis, megadrive and megadrivejp systems\n* (Windows) Added Amiberry standalone as an alternative emulator for the amiga, amiga1200, amiga600, amigacd32 and cdtv systems\n* (Windows) Added ArcadeDuck standalone as an alternative emulator for the arcade, consolearcade and mame systems\n* (Windows) Added an additional find rule entry for PCSX2\n* (Windows) Added \"Shortcut or script\" as an alternative emulator for the xbox system\n* (Windows) Added the .lnk file extension to the xbox system\n* (Windows) Added import rules for the xbox system\n* (Windows) Added the .lindbergh file extension to the arcade, mame and pcarcade systems\n* Added the .acgame file extension to the consolearcade system on Linux, macOS and Windows\n* Added the .acgame and .arcadedef file extensions to the arcade and mame systems on Linux, macOS and Windows\n* Added the .a0, .b0 and .rom file extensions to the vic20 system\n* Added the .dsi and .ids file extensions to the nds system\n* (linear-es-de) Updated the system metadata from the upstream system-metadata repository\n* (Linux) Fixed an AppImage build issue caused by a URL change on GitLab\n* Added .m4v as a supported video file extension\n* Added forward compatibility for reading the alternativeEmulator element from the gameList root element of the gamelist.xml files\n* Added forward compatibility for reading the es_settings.xml file with a \"settings\" root element\n* Added forward compatibility for reading the MAME resource files with \"mamebioses\", \"mamedevices\" and \"mamenames\" root elements\n* The scraper will no longer download media with unsupported file extensions\n* Made multiple improvements to the PDF viewer (optimizations, fixed memory leaks etc.)\n* The UTF8-CPP dependency is now only built on Android\n* (Android) Updated the build environment\n* (Android) Updated a number of Java and Kotlin dependencies\n* (Android) Updated libiconv to 1.19, gettext/libintl to 1.0, ICU to 78.3, libpng to 1.6.58 and libjpeg-turbo to 3.1.4.1\n* (Android) Updated LibTIFF to 4.7.1, OpenJPEG to 2.5.4, HarfBuzz to 14.2.1, FreeType to 2.14.3 and Poppler to 26.06.0\n* (Android) Updated OpenSSL to 4.0.1, curl to 8.20.0 and libgit2 to 1.9.4\n* (macOS) Updated libiconv to 1.19, gettext/libintl to 1.0, ICU to 78.3, libpng to 1.6.58 and libjpeg-turbo to 3.1.4.1\n* (macOS) Updated LibTIFF to 4.7.1, OpenJPEG to 2.5.4, HarfBuzz to 14.2.1, FreeType to 2.14.3 and Poppler to 26.06.0\n* (macOS) Updated libgit2 to 1.9.4, dav1d to 1.5.3 and FFmpeg to 8.1.1\n* (Windows) Updated gettext/libintl to 0.26, ICU to 78.3, OpenSSL to 4.0.1, curl to 8.20.0 and GLEW to 2.3.1\n* (Windows) Updated HarfBuzz to 14.2.1, FreeType to 2.14.3, libgit2 to 1.9.4, Poppler to 26.02.0 and FFmpeg to 8.1.1\n* Updated the MAME index files to include ROMs up to MAME version 0.289\n* Bundled the August 2026 release of the Mozilla TLS/SSL certificates\n* Translation updates for all languages\n\n### Bug fixes\n\n* Some specific theme configuration for the system status indicators could lead to a crash on battery charge status changes\n* Auto-adjusting font sizes for themes that defined values outside the allowed size range caused a minor memory leak\n* (Android) The MAME4droid Current [Diskette] and MAME4droid Current [Software list] emulator entries for the adam system didn't work correctly\n* (Android) The MAME4droid Current [FM-7 Software list] and MAME4droid Current [FM77AV Software list] emulator entries for the fm7 system didn't work correctly\n* (Linux ARM) The find rule entries for PICO-8 used the 32-bit build instead of the 64-bit build\n* (Linux) Multiple emulators were missing Flatpak systempath find rule entries\n* (macOS) Worked around an operating system bug where some server responses like 404 errors could lead to incorrectly reported network errors\n* (macOS) The Stella 2023 RetroArch core could not be used as the es_systems.xml entry was invalid",
+          "version": "v1.0",
+          "release_notes": "Fichier direct",
           "assets": [
             {
-              "filename": "ES-DE_x64_SteamDeck.AppImage",
-              "url": "https://gitlab.com/es-de/emulationstation-de/-/package_files/357718506/download",
-              "sha256": "25c99841f14bc77272332dfc6bff6b219d3e77734380afbabb72a729f44161dc"
-            },
-            {
-              "filename": "ES-DE_aarch64.AppImage",
-              "url": "https://gitlab.com/es-de/emulationstation-de/-/package_files/357718204/download",
-              "sha256": "b6d34657842db89628d5bc42ed465b605108b45cb1d16b15332d6c9f60136a4b"
-            },
-            {
-              "filename": "ES-DE_x64.AppImage",
-              "url": "https://gitlab.com/es-de/emulationstation-de/-/package_files/357718352/download",
-              "sha256": "abc2999a12385f85775bd3f986fa891c76b69df3791f7c12e4c783cf3c3630f5"
-            },
-            {
-              "filename": "ES-DE_3.5.0-x64.dmg",
-              "url": "https://gitlab.com/es-de/emulationstation-de/-/package_files/357717755/download",
-              "sha256": "36418337e9f499506ee4fed6f8c880665abfb24eda1fde0b23f224f0ca69cd39"
-            },
-            {
-              "filename": "ES-DE_3.5.0-arm64.dmg",
-              "url": "https://gitlab.com/es-de/emulationstation-de/-/package_files/357717468/download",
-              "sha256": "060bd289fa17f8f07bac2eb688698047f7be79b80495983f08580b5f1a046e1e"
-            },
-            {
-              "filename": "ES-DE_3.5.0-x64.exe",
-              "url": "https://gitlab.com/es-de/emulationstation-de/-/package_files/357717909/download",
-              "sha256": "d673fc0b7af87b537d71eabce7c1bb28eda39ae025b7f99122ddd94217ebe909"
-            },
-            {
-              "filename": "ES-DE_3.5.0-x64_Portable.zip",
-              "url": "https://gitlab.com/es-de/emulationstation-de/-/package_files/357718057/download",
-              "sha256": "0231edd066a36a9d22d280631cda6b6c1b2afa6dca699bef20e4956a624b7801"
+              "filename": "emulationstation-de",
+              "url": "https://gitlab.com/es-de/emulationstation-de",
+              "sha256": "e93330cb4d59c09422ce9e9f5888750e52eebf8c69a6eac1f2d1c4343f7926a6"
             }
           ],
           "source_type": "gitlab",
