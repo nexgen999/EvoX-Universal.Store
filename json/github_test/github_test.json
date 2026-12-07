@@ -45,23 +45,23 @@
     {
       "name": "flycast-dojo",
       "description": "Flycast Dojo is a fork of Flycast, a multi-platform Sega Dreamcast, Naomi and Atomiswave emulator derived from Reicast, with a focus on netplay features and replay",
-      "version": "dojo-7.9",
-      "release_notes": "Automated release with builds for Windows, Linux, and macOS.\r\n\r\n**Full Changelog**: https://github.com/blueminder/flycast-dojo/compare/dojo-7.8...dojo-7.9",
+      "version": "dojo-7.10",
+      "release_notes": "Automated release with builds for Windows, Linux, and macOS.\n\n**Full Changelog**: https://github.com/blueminder/flycast-dojo/compare/dojo-7.9...dojo-7.10",
       "assets": [
         {
           "filename": "flycast-dojo-linux.zip",
-          "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.9/flycast-dojo-linux.zip",
-          "sha256": "c7cae9767d8cc199dbc24cabb38978cb9bf4a6273165ca98bce06bcfae104a3d"
-        },
-        {
-          "filename": "flycast-dojo-mac.zip",
-          "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.9/flycast-dojo-mac.zip",
-          "sha256": "5a9c5567442229fde3d27dd4961a36cb3bbfcf74525cb2d7c0c620236f039e8c"
+          "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-linux.zip",
+          "sha256": "d4cc0e6133f142cbe0a6344f92e28289226b6e246c6d1554bee734283e7ea63a"
         },
         {
           "filename": "flycast-dojo-windows.zip",
-          "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.9/flycast-dojo-windows.zip",
-          "sha256": "92cba733d93f883568c2f55eadd55858ce55e0806c4dd810f0e9c48a1c8c4295"
+          "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-windows.zip",
+          "sha256": "3877d86b5200b00992d7c95ecb2e51be23f7357b07161e5f9b52ea64b9863212"
+        },
+        {
+          "filename": "flycast.app.zip",
+          "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast.app.zip",
+          "sha256": "5d9e22d2977c700fb0fee15412d023008a7aad5e17ff038277fcad5eba6023e3"
         }
       ],
       "source_type": "github",
