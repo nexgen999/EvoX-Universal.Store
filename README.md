@@ -56,7 +56,7 @@ Le fichier `config.json` permet de personnaliser l'interface web du Store sans t
 | Switch-Emu | Switch-Emu | Ryubing | v1.0 |
 | Switch-Emu | Switch-Emu | Kenji-NX | v1.0 |
 | Switch-Emu | Switch-Emu | eden-stable | v0.2.1 |
-| Switch-Emu | Switch-Emu | eden-nightly | v1796600790.a792d808f4 |
+| Switch-Emu | Switch-Emu | eden-nightly | v1796709313.34de325f73 |
 | gitlab_test | gitlab_test | emulationstation-de | v1.0 |
 | forgejo_test | forgejo_test | elf-arsenal | v1.0 |
 | html_test | html_test | retroarch_windows_nightly | v1.0 |
