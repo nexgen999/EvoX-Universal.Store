@@ -1,7 +1,28 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-12-09T20:30:21.568792Z",
+  "updated_at": "2026-12-10T14:05:40.705164Z",
   "store": [
+    {
+      "category": "html_test",
+      "subcategory": "html_test",
+      "apps": [
+        {
+          "name": "retroarch_windows_nightly",
+          "description": "retroarch",
+          "version": "v1.0",
+          "release_notes": "Fichier direct",
+          "assets": [
+            {
+              "filename": "RetroArch-Win64-setup.exe",
+              "url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe",
+              "sha256": "6c41f676093a9749bdfd6d1e28f0b4a3c15a9736ec748c56b0cdc519c7b1bae7"
+            }
+          ],
+          "source_type": "generic",
+          "repo_url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe"
+        }
+      ]
+    },
     {
       "category": "github_test",
       "subcategory": "github_test",
@@ -154,6 +175,48 @@
       ]
     },
     {
+      "category": "forgejo_test",
+      "subcategory": "forgejo_test",
+      "apps": [
+        {
+          "name": "elf-arsenal",
+          "description": "elf-arsenal",
+          "version": "v1.6.23",
+          "release_notes": "Firmware coverage, a PKG installer that takes links, and a download queue that\r\nstops hiding what it is doing.\r\n\r\n## PKG Installer\r\n\r\n**Install from a link.** Paste URLs one per line, or give it the address of a\r\npage that lists them — an archive.org item, an open directory index, anything\r\nthat is just anchors — and the console reads that page and hands back the .pkg\r\nlinks to pick from. Doing the fetch on the console also sidesteps the CORS\r\nrefusals a browser would hit. Links go on a queue with a single worker, since\r\ninstalls serialise down there anyway; it reports per-item state and refuses\r\nduplicates that are still pending.\r\n\r\n## Firmware coverage\r\n\r\nEvery payload is rebuilt against the current SDK, so all of them now carry the\r\nfull 3.00–13.60 dispatch. zftpd was the one that mattered: it stopped at 10.60\r\nand was reachable from the FTP daemon switch. The firmware check that catches\r\nthis now also runs on the argv spawn path, which was skipping it.\r\n\r\nThe ShellCore PPR patch gains tables for **6.50** and **10.60**, taking it to 50\r\nof 51 firmwares — only 9.05 is missing, and no image for it exists to derive one\r\nfrom. Both new tables were carried over from neighbouring firmwares rather than\r\nread off a console; `tools/verify-firmware-tables.py` checks every table against\r\na real firmware image and all 51 pass, 561 sites, nothing failing. The same tool\r\nverifies kmonitor's kernel offsets against decrypted kernels — 51 of 52.\r\n\r\n**The patcher now looks before it writes.** Each entry replaces a specific\r\ninstruction, and nothing checked that the instruction was there; an offset that\r\ndid not describe the running build was written anyway. Anything unexpected is\r\nskipped now, which is also what makes a derived table safe to ship.\r\n\r\n",
+          "assets": [
+            {
+              "filename": "elf-arsenal.elf",
+              "url": "https://git.etawen.dev/soniciso/elf-arsenal/releases/download/v1.6.23/elf-arsenal.elf",
+              "sha256": ""
+            }
+          ],
+          "source_type": "forgejo",
+          "repo_url": "https://git.etawen.dev/soniciso/elf-arsenal"
+        }
+      ]
+    },
+    {
+      "category": "gitlab_test",
+      "subcategory": "gitlab_test",
+      "apps": [
+        {
+          "name": "emulationstation-de",
+          "description": "ES-DE",
+          "version": "v1.0",
+          "release_notes": "Fichier direct",
+          "assets": [
+            {
+              "filename": "emulationstation-de",
+              "url": "https://gitlab.com/es-de/emulationstation-de",
+              "sha256": "398fa2c2e9288bdc8c2bd8b22e895745d9c51384cbf1d53c8b861c1e6fdc95ad"
+            }
+          ],
+          "source_type": "gitlab",
+          "repo_url": "https://gitlab.com/es-de/emulationstation-de"
+        }
+      ]
+    },
+    {
       "category": "Switch-Emu",
       "subcategory": "Switch-Emu",
       "apps": [
@@ -211,7 +274,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "99c5139449df9a4fe956ffbec22ebfb9dd3d3fdadf9f2e146afab48e98b12b77"
+              "sha256": "995a93b8a50c07960a77f07512a1d3732ebf5da7d452fde72f7cb20aa8678502"
             }
           ],
           "source_type": "forgejo",
@@ -226,7 +289,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": "8d44ae18ccd39ad4fdd697a00523ba2cbdcb99351b927b3b3cedd7b04a43ddd3"
+              "sha256": "7489b809b5790ff936ab91a1dc1ac20822d826d250e07d01f8808a5f01150d8d"
             }
           ],
           "source_type": "forgejo",
@@ -420,80 +483,17 @@
         {
           "name": "eden-nightly",
           "description": "eden-nightly",
-          "version": "v1796709313.34de325f73",
-          "release_notes": "Nightly build of commit [`34de325f73`](https://git.eden-emu.dev/eden-emu/eden/compare/a792d808f4..34de325f733e0edd07dacbd3feb82328d99573de).\n\n## Changelog\n\n- [shader_recompiler] implement IMUL32I (MGR) (#4897) [`34de325f73`](https://git.eden-emu.dev/eden-emu/eden/commit/34de325f733e0edd07dacbd3feb82328d99573de)\n  - PR #[4897](https://git.eden-emu.dev/eden-emu/eden/pulls/4897) merged on 2026-12-07 by xbzk\n\n\n# Packages\n\n## Targets\n\nEach build is optimized for a specific architecture and uses a specific compiler.\n\n- **aarch64/arm64**: For devices that use the armv8-a instruction set; e.g. Snapdragon X, all Android devices, and Apple Silicon Macs.\n- **amd64**: For devices that use the amd64 (aka x86_64) instruction set; this is exclusively used by Intel and AMD CPUs and is only found on desktops.\n- **v3**: For devices that use the x86_64-v3 instruction set or newer; this is found on Ryzen, Intel 4th Generation (Haswell), and newer.\n\n### PGO\n\nPGO builds usually perform ~10-30% better than standard builds, and are thus generally recommended for all users.\n\n## Linux\n\nLinux packages are distributed via AppImage.\n[zsync](https://zsync.moria.org.uk/) files are provided for easier updating, such as via\n[AM](https://github.com/ivan-hc/AM).\n\n| Build Type | Standard | PGO (Recommended) | Notes |\n|------------|----------|-----------|-------|\n| amd64 | [Standard AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-amd64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-amd64-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-amd64-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-amd64-clang-pgo.AppImage.zsync)) |  |\n| Legacy amd64 | [Standard AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-legacy-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-legacy-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-legacy-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-legacy-clang-pgo.AppImage.zsync)) | Pre-Ryzen or Haswell CPUs (expect sadness) |\n| Steam Deck | [Standard AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-steamdeck-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-steamdeck-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-steamdeck-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-steamdeck-clang-pgo.AppImage.zsync)) | Zen 2 |\n| Zen 4 | [Standard AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-rog-ally-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-rog-ally-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-rog-ally-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-rog-ally-clang-pgo.AppImage.zsync)) | Zen 4 (AMD Z1/Z2, ROG Ally X, Legion Go S) |\n| ARM (aarch64) | [Standard AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-aarch64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-aarch64-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-34de325f73-aarch64-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Linux-aarch64-clang-pgo.AppImage.zsync)) |  |\n\n## Windows\n\nWindows packages are in-place zip files. Setup files are soon to come.\n\n| Build Type | Standard | PGO (Recommended) | Notes |\n|------------|----------|-------------------|-------|\n| amd64/x86_64 (MSVC) | [MSVC zip](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Windows-34de325f73-amd64-msvc-standard.zip) |  | Use if you encounter graphical issues on other builds (e.g. Pokemon Scarlet & Violet) |\n| amd64/x86_64 v3 | [Standard zip](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Windows-34de325f73-amd64-gcc-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Windows-34de325f73-amd64-clang-pgo.zip) | Built with MinGW. Requires Ryzen, 4th gen Intel, or newer |\n| Zen 4 | [Standard zip](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Windows-34de325f73-rog-ally-gcc-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Windows-34de325f73-rog-ally-clang-pgo.zip) | Requires Zen 4 or newer (e.g. ROG Ally X, Legion Go S). Incompatible with Intel |\n| aarch64/arm64 | [Standard zip](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Windows-34de325f73-arm64-clang-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Windows-34de325f73-arm64-clang-pgo.zip) | Snapdragon devices |\n\n## Android\n\n\n| Build Type |  | Notes |\n|------------|--|-------|\n| Standard | [Standard APK](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Android-34de325f73-standard.apk) |  | The standard build. Most users should use this. |\n| Genshin Spoof | [Genshin Spoof APK](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Android-34de325f73-optimized.apk) |  | Spoofs Eden as Genshin Impact, which may enable optimizations/frame generation on some flagship devices. |\n| Legacy | [Legacy APK](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-Android-34de325f73-legacy.apk) |  | For Snapdragon 865 and other unsupported chipsets |\n\n## macOS\n\nmacOS comes in a DMG image. These builds are currently experimental, and you should expect major graphical glitches and crashes.\nIn order to run the app, you *may* need to go to System Settings -> Privacy & Security -> Security -> Allow untrusted app.\n\n- [macOS DMG](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-macOS-34de325f73.dmg)\n\n## Torrent\n\nA torrent containing all artifacts. To use this, simply download the torrent and import it into your\nfavorite torrent client (BitTorrent only!), and artifacts will be downloaded automatically.\n- [Torrent](https://nightly.eden-emu.dev/v1796709313.34de325f73/Eden-34de325f73.torrent)",
+          "version": "v1796886898.a5ddb07dd1",
+          "release_notes": "Nightly build of commit [`a5ddb07dd1`](https://git.eden-emu.dev/eden-emu/eden/compare/34de325f73..a5ddb07dd1575c2b96de1f51dfe35646f7df3f84).\n\n## Changelog\n\n- [kernel] Kernel does not wait until service threads have finished, causing memory leakage (#4844) [`a5ddb07dd1`](https://git.eden-emu.dev/eden-emu/eden/commit/a5ddb07dd1575c2b96de1f51dfe35646f7df3f84)\n  - PR #[4844](https://git.eden-emu.dev/eden-emu/eden/pulls/4844) merged on 2026-12-10 by brickframe\n- [shader_recompiler] storage buffer base search stops at truth values (#4843) [`32b3a88e82`](https://git.eden-emu.dev/eden-emu/eden/commit/32b3a88e82ef1d8ba49e37d4639088e24bec2971)\n  - PR #[4843](https://git.eden-emu.dev/eden-emu/eden/pulls/4843) merged on 2026-12-10 by John\n- [nvhost_as_gpu] UnmapBuffer frees an unaligned size, leaking GPU address space (#4841) [`58212dfd1f`](https://git.eden-emu.dev/eden-emu/eden/commit/58212dfd1f714a3d43d31a77d72ca23e917c0759)\n  - PR #[4841](https://git.eden-emu.dev/eden-emu/eden/pulls/4841) merged on 2026-12-09 by brickframe\n- [vk] present-thread flushes the scheduler (#4839) [`3c303d6bb9`](https://git.eden-emu.dev/eden-emu/eden/commit/3c303d6bb9c1a27c52627cabb80358bc22ab06e8)\n  - PR #[4839](https://git.eden-emu.dev/eden-emu/eden/pulls/4839) merged on 2026-12-09 by brickframe\n- [video_core] Release GPU channels the guest closes (#4823) [`9d741186ac`](https://git.eden-emu.dev/eden-emu/eden/commit/9d741186ac934b43fa57f0bdf252581a2e50dff8)\n  - PR #[4823](https://git.eden-emu.dev/eden-emu/eden/pulls/4823) merged on 2026-12-09 by John\n- [dynarmic] x64 patch table without an entry per compiled block (#4822) [`40895a4a1e`](https://git.eden-emu.dev/eden-emu/eden/commit/40895a4a1eb4e494d1cf258e23b6272265e99cde)\n  - PR #[4822](https://git.eden-emu.dev/eden-emu/eden/pulls/4822) merged on 2026-12-09 by John\n- [texture_cache] async ASTC-decode writes to an image already removed (#4807) [`0ffa9605f4`](https://git.eden-emu.dev/eden-emu/eden/commit/0ffa9605f483c1519340fda888db605cac64c1b9)\n  - PR #[4807](https://git.eden-emu.dev/eden-emu/eden/pulls/4807) merged on 2026-12-09 by brickframe\n- [video_core] Fix metroid glitch by limiting buffer size (#4820) [`17ec56165a`](https://git.eden-emu.dev/eden-emu/eden/commit/17ec56165a1044acf9e39590a095f1c85d526450)\n  - PR #[4820](https://git.eden-emu.dev/eden-emu/eden/pulls/4820) merged on 2026-12-09 by Corderly1\n- [meta] seasonal winter 2026 icon (#4798) [`5e2a3506ec`](https://git.eden-emu.dev/eden-emu/eden/commit/5e2a3506ecf286e1478af4840fc67b381377dda8)\n  - PR #[4798](https://git.eden-emu.dev/eden-emu/eden/pulls/4798) merged on 2026-12-09 by Nathantendo\n- [video_core] Fence counter reports left over at the end of a command list (#4759) [`664d48a1e5`](https://git.eden-emu.dev/eden-emu/eden/commit/664d48a1e587a6f7ae1a1a4adc0023f90255d309)\n  - PR #[4759](https://git.eden-emu.dev/eden-emu/eden/pulls/4759) merged on 2026-12-09 by kadenm\n- [core, qt, video_core, yuzu_cmd] Desktop-side unreachable code audit (#4918) [`23902ff86d`](https://git.eden-emu.dev/eden-emu/eden/commit/23902ff86ddf9e3db987a290800d8bda909863db)\n  - PR #[4918](https://git.eden-emu.dev/eden-emu/eden/pulls/4918) merged on 2026-12-08 by crueter\n- [dist, android] Update translations from Transifex for Dec 07 (#4912) [`5279f3b088`](https://git.eden-emu.dev/eden-emu/eden/commit/5279f3b0884d1d58d31b696e8807217602069942)\n  - PR #[4912](https://git.eden-emu.dev/eden-emu/eden/pulls/4912) merged on 2026-12-08 by Eden CI\n\n\n# Packages\n\n## Targets\n\nEach build is optimized for a specific architecture and uses a specific compiler.\n\n- **aarch64/arm64**: For devices that use the armv8-a instruction set; e.g. Snapdragon X, all Android devices, and Apple Silicon Macs.\n- **amd64**: For devices that use the amd64 (aka x86_64) instruction set; this is exclusively used by Intel and AMD CPUs and is only found on desktops.\n- **v3**: For devices that use the x86_64-v3 instruction set or newer; this is found on Ryzen, Intel 4th Generation (Haswell), and newer.\n\n### PGO\n\nPGO builds usually perform ~10-30% better than standard builds, and are thus generally recommended for all users.\n\n## Linux\n\nLinux packages are distributed via AppImage.\n[zsync](https://zsync.moria.org.uk/) files are provided for easier updating, such as via\n[AM](https://github.com/ivan-hc/AM).\n\n| Build Type | Standard | PGO (Recommended) | Notes |\n|------------|----------|-----------|-------|\n| amd64 | [Standard AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-amd64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-amd64-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-amd64-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-amd64-clang-pgo.AppImage.zsync)) |  |\n| Legacy amd64 | [Standard AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-legacy-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-legacy-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-legacy-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-legacy-clang-pgo.AppImage.zsync)) | Pre-Ryzen or Haswell CPUs (expect sadness) |\n| Steam Deck | [Standard AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-steamdeck-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-steamdeck-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-steamdeck-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-steamdeck-clang-pgo.AppImage.zsync)) | Zen 2 |\n| Zen 4 | [Standard AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-rog-ally-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-rog-ally-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-rog-ally-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-rog-ally-clang-pgo.AppImage.zsync)) | Zen 4 (AMD Z1/Z2, ROG Ally X, Legion Go S) |\n| ARM (aarch64) | [Standard AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-aarch64-gcc-standard.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-aarch64-gcc-standard.AppImage.zsync)) | [PGO AppImage](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-a5ddb07dd1-aarch64-clang-pgo.AppImage) ([zsync](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Linux-aarch64-clang-pgo.AppImage.zsync)) |  |\n\n## Windows\n\nWindows packages are in-place zip files. Setup files are soon to come.\n\n| Build Type | Standard | PGO (Recommended) | Notes |\n|------------|----------|-------------------|-------|\n| amd64/x86_64 (MSVC) | [MSVC zip](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Windows-a5ddb07dd1-amd64-msvc-standard.zip) |  | Use if you encounter graphical issues on other builds (e.g. Pokemon Scarlet & Violet) |\n| amd64/x86_64 v3 | [Standard zip](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Windows-a5ddb07dd1-amd64-gcc-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Windows-a5ddb07dd1-amd64-clang-pgo.zip) | Built with MinGW. Requires Ryzen, 4th gen Intel, or newer |\n| Zen 4 | [Standard zip](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Windows-a5ddb07dd1-rog-ally-gcc-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Windows-a5ddb07dd1-rog-ally-clang-pgo.zip) | Requires Zen 4 or newer (e.g. ROG Ally X, Legion Go S). Incompatible with Intel |\n| aarch64/arm64 | [Standard zip](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Windows-a5ddb07dd1-arm64-clang-standard.zip) | [PGO zip](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Windows-a5ddb07dd1-arm64-clang-pgo.zip) | Snapdragon devices |\n\n## Android\n\n\n| Build Type |  | Notes |\n|------------|--|-------|\n| Standard | [Standard APK](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Android-a5ddb07dd1-standard.apk) |  | The standard build. Most users should use this. |\n| Genshin Spoof | [Genshin Spoof APK](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Android-a5ddb07dd1-optimized.apk) |  | Spoofs Eden as Genshin Impact, which may enable optimizations/frame generation on some flagship devices. |\n| Legacy | [Legacy APK](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-Android-a5ddb07dd1-legacy.apk) |  | For Snapdragon 865 and other unsupported chipsets |\n\n## macOS\n\nmacOS comes in a DMG image. These builds are currently experimental, and you should expect major graphical glitches and crashes.\nIn order to run the app, you *may* need to go to System Settings -> Privacy & Security -> Security -> Allow untrusted app.\n\n- [macOS DMG](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-macOS-a5ddb07dd1.dmg)\n\n## Torrent\n\nA torrent containing all artifacts. To use this, simply download the torrent and import it into your\nfavorite torrent client (BitTorrent only!), and artifacts will be downloaded automatically.\n- [Torrent](https://nightly.eden-emu.dev/v1796886898.a5ddb07dd1/Eden-a5ddb07dd1.torrent)",
           "assets": [
             {
-              "filename": "nightly-v1796709313.34de325f73.zip",
-              "url": "https://git.eden-emu.dev/eden-ci/nightly/archive/v1796709313.34de325f73.zip",
+              "filename": "nightly-v1796886898.a5ddb07dd1.zip",
+              "url": "https://git.eden-emu.dev/eden-ci/nightly/archive/v1796886898.a5ddb07dd1.zip",
               "sha256": "7192da7cb76bc4befe1d30ec66a0d86ffff39a957743dcbea4f579e2e47f7a8d"
             }
           ],
           "source_type": "forgejo",
           "repo_url": "https://git.eden-emu.dev/eden-ci/nightly"
-        }
-      ]
-    },
-    {
-      "category": "gitlab_test",
-      "subcategory": "gitlab_test",
-      "apps": [
-        {
-          "name": "emulationstation-de",
-          "description": "ES-DE",
-          "version": "v1.0",
-          "release_notes": "Fichier direct",
-          "assets": [
-            {
-              "filename": "emulationstation-de",
-              "url": "https://gitlab.com/es-de/emulationstation-de",
-              "sha256": "8522a9d7e3456f14be6a217d661169f937be6f40c452b6a3d8f18239bf2b6590"
-            }
-          ],
-          "source_type": "gitlab",
-          "repo_url": "https://gitlab.com/es-de/emulationstation-de"
-        }
-      ]
-    },
-    {
-      "category": "forgejo_test",
-      "subcategory": "forgejo_test",
-      "apps": [
-        {
-          "name": "elf-arsenal",
-          "description": "elf-arsenal",
-          "version": "v1.6.23",
-          "release_notes": "Firmware coverage, a PKG installer that takes links, and a download queue that\r\nstops hiding what it is doing.\r\n\r\n## PKG Installer\r\n\r\n**Install from a link.** Paste URLs one per line, or give it the address of a\r\npage that lists them — an archive.org item, an open directory index, anything\r\nthat is just anchors — and the console reads that page and hands back the .pkg\r\nlinks to pick from. Doing the fetch on the console also sidesteps the CORS\r\nrefusals a browser would hit. Links go on a queue with a single worker, since\r\ninstalls serialise down there anyway; it reports per-item state and refuses\r\nduplicates that are still pending.\r\n\r\n## Firmware coverage\r\n\r\nEvery payload is rebuilt against the current SDK, so all of them now carry the\r\nfull 3.00–13.60 dispatch. zftpd was the one that mattered: it stopped at 10.60\r\nand was reachable from the FTP daemon switch. The firmware check that catches\r\nthis now also runs on the argv spawn path, which was skipping it.\r\n\r\nThe ShellCore PPR patch gains tables for **6.50** and **10.60**, taking it to 50\r\nof 51 firmwares — only 9.05 is missing, and no image for it exists to derive one\r\nfrom. Both new tables were carried over from neighbouring firmwares rather than\r\nread off a console; `tools/verify-firmware-tables.py` checks every table against\r\na real firmware image and all 51 pass, 561 sites, nothing failing. The same tool\r\nverifies kmonitor's kernel offsets against decrypted kernels — 51 of 52.\r\n\r\n**The patcher now looks before it writes.** Each entry replaces a specific\r\ninstruction, and nothing checked that the instruction was there; an offset that\r\ndid not describe the running build was written anyway. Anything unexpected is\r\nskipped now, which is also what makes a derived table safe to ship.\r\n\r\n",
-          "assets": [
-            {
-              "filename": "elf-arsenal.elf",
-              "url": "https://git.etawen.dev/soniciso/elf-arsenal/releases/download/v1.6.23/elf-arsenal.elf",
-              "sha256": ""
-            }
-          ],
-          "source_type": "forgejo",
-          "repo_url": "https://git.etawen.dev/soniciso/elf-arsenal"
-        }
-      ]
-    },
-    {
-      "category": "html_test",
-      "subcategory": "html_test",
-      "apps": [
-        {
-          "name": "retroarch_windows_nightly",
-          "description": "retroarch",
-          "version": "v1.0",
-          "release_notes": "Fichier direct",
-          "assets": [
-            {
-              "filename": "RetroArch-Win64-setup.exe",
-              "url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe",
-              "sha256": "6c41f676093a9749bdfd6d1e28f0b4a3c15a9736ec748c56b0cdc519c7b1bae7"
-            }
-          ],
-          "source_type": "generic",
-          "repo_url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe"
         }
       ]
     }
