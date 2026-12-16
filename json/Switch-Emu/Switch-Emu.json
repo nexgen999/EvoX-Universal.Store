@@ -56,7 +56,7 @@
         {
           "filename": "Ryubing",
           "url": "https://git.ryujinx.app/projects/Ryubing",
-          "sha256": "d3cb64c8c186abacb3c083e8b9d0fdf9d2590b79db7c5cb8ec6244953386b47e"
+          "sha256": "bd16a13b78383cf3d16fd665d902c7d3b24af0061097f1c0d6a6806b9268c50f"
         }
       ],
       "source_type": "forgejo",
@@ -71,7 +71,7 @@
         {
           "filename": "Kenji-NX",
           "url": "https://git.ryujinx.app/projects/Kenji-NX",
-          "sha256": "6095221b1945b46f70407173bc9c1f05a9dd571340d82d8bedc2021e0e104e71"
+          "sha256": "93fbf4e59455e5a288cdce40def93fbf192e064967ca6c36109e8f8fd9f856c2"
         }
       ],
       "source_type": "forgejo",
