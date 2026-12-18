@@ -71,77 +71,77 @@
       "name": "duckstation",
       "description": "DuckStation - PlayStation 1, aka. PSX Emulator",
       "version": "latest",
-      "release_notes": "## Commits\r\n- 1e3905fcb Qt: Don't try to translate Android English plurals\r\n- 01f2fdefb MSBuild: Put tests in their own solution folder\r\n- e7f3a73d0 Qt: Fix post-processing config pane inflating window minimum size\r\n- 4322278cd Qt: Draw post-processing settings pages on cards\r\n- 61bc35d8f Qt: Draw graphics settings tab group boxes as sections of one card\r\n- 4d1f2220f Qt: Scroll settings pages vertically when they don't fit\r\n- 68e8d9121 Qt: Prevent a window from being positioned offscreen\r\n- d53c3c4fa Qt: Add card to graphics page in setup wizard\r\n- cd52b8416 Qt: Register Roboto with fontconfig for real bold weights on Linux\r\n- d4196f519 Qt: Remove font wght workaround for generated artwork\r\n- 19a4fe203 CubebAudioStream: Fix 5.1 layout missing LFE channel\r\n- 3bc2f906e XAudio2AudioStream: Use WAVEFORMATEXTENSIBLE with channel mask\r\n- ac3fe7320 AudioStream: Use explicit channel layout instead of channel count\r\n- 96237f1c8 AudioStream: Add matrix surround decoding\r\n- ad49207e7 FullscreenUI: Fix help text for Clear Binding\r\n- 1134ea8af AudioStream: Provide short stretch mode labels\r\n- 1e19c8a85 Qt: Put audio/video capture settings in their own groups\r\n- 3a9fb737f Qt: Adjust default settings window size\r\n- 6a55701b2 Qt: Move frame number OSD to OSD settings\r\n- 6c87d3e21 Qt: Extract VerticalScrollArea to global class\r\n- fd159d2a9 Qt: Directly use VerticalScrollArea in ui file\r\n- 98072bcc9 Qt: Make achievements settings portion scroll\r\n- e5f84ad1e Qt: Bold login status in achievements settings\r\n- 182f81a79 Update duckstation-qt_ru.ts (#3841)\r\n- 73b990432 Qt: Backport tri-state ToggleButton\r\n- ae5c43490 Qt: Rework achievement settings page\r\n- 6acbdd573 Qt: Change default theme to Dark Ocean\r\n- 7fae9227c Qt: Reduce size of scroll bar and make it expand on hover\r\n- 6a5e69f0f Qt: Apply modern styling to memory editor/scanner\r\n- bdc13f2c5 FullscreenUI: Add missing time stretch options\r\n- 1a50b2825 Qt: Add CollapsibleCardButton widget\r\n- 996d0ea6e Qt: Hide automatic patches by default\r\n- 17b195072 Qt: Move a few settings from debugging to advanced\r\n- 896352a21 Settings: Allow null backend to be configured\r\n- f6c6ae1cc SPU: Add user-configurable CD audio volume override\r\n- b5a97bae9 RegTest: Add -readwatch option for memory read trace points\r\n- 45ba3ed1c GPU/HW: Wrap Y coordinates of chunked overlapping VRAM copies\r\n- 4eb543256 GPU/HW: Only do software VRAM copy once for chunked copies\r\n- efcd0be5f GPU/HW: Don't drop overlapping copies that aren't chunked\r\n- 95d91ac52 Revert \"OpenGLDevice: Use non-coherent texture buffer mapping on Adreno\"\r\n- 0dd405400 GameDB: Disable PGXP culling for Robin Lloyd no Bouken\r\n- 9b7724568 Android: Update translation strings\r\n- c8064517f GPUDevice: Split post-processing to its own pipeline layout\r\n- c8f34ade8 D3D12Device: Allocate sampler groups of variable size\r\n- 3a314c37f Deps: Update to 20261209\r\n- c8857a07a Deps: Update bundled ffmpeg headers to 9.1\r\n- 217cfdda3 GPUDevice: Preserve SPIR-V stage interfaces for HLSL\r\n- 629c9cea4 GPUDevice: Optimize SPIR-V when translating to GLSL\r\n- 16436dbc8 Hotkeys: Add Toggle Cheats\r\n- b11f163f0 CPU/CodeCache: Reduce interpreter fallbacks due to backpatching\r\n- de30d2a67 Qt: Lay out XInput/DInput section horizontally\r\n- d1d7c3dce Qt: Reduce default controller settings window height\r\n- 6a86e0837 Qt: Match controller settings icon size to main settings\r\n- ada626051 Qt: Don't display unbound text in hotkey list",
+      "release_notes": "## Commits\r\n- c01e4e8e5 CPU/CodeCache: Predictively backpatch loadstores within the same block\r\n- 858b4ac1d Settings: Replace DisplayExclusiveFullscreenControl with SettingOverrideMode\r\n- 1f21e9c9b Settings: Make disable-mailbox-presentation a three-way setting\r\n- 7988e53a8 System: Fall back to mailbox when FIFO repeatedly misses vblank\r\n- 6328e9e59 Settings: Reduce padding in struct\r\n- a27f57e14 Qt: Update label enable state for rewind as well\r\n- 1e9f1a5c9 PostProcessing/Slang: Use the stage viewport for uniforms and presentation\r\n- da57af166 PostProcessing/Slang: Draw unscaled final pass at viewport size\r\n- 76a5dab7d GPU/HW: Limit FMV chroma smoothing to 24-bit scanout\r\n- 75942fc87 GPU: Add 100hz/120hz frame rate modes\r\n- e714fd4d9 Cheats: Fix a lower CPU clock override overriding a higher value\r\n- 0e5df74ed GPU: Reduce Lanczos ringing and reuse axis weights\r\n- 3fdebf60d GPU: Add edge-directed display scaling\r\n- dc5be3c39 GPU: Guide FMV chroma smoothing with full-resolution luma\r\n- 481d3d0db GPU: Add adaptive deblocking for 24-bit MDEC video\r\n- 1c1833ad7 Qt: Slight movement on some graphics options\r\n- ff5e51b68 Atualização Português do Brasil (#3843)\r\n- e4688d686 FullscreenUI: Slightly reduce pause menu item spacing\r\n- 2c7a30497 GPUBackend: Fix black line at edge of save state screenshots\r\n- ca7795fb0 Pad: Fix stale memory card backup after loading state with runahead\r\n- 34b31b4d2 Hotkeys: Fix crash when toggling PGXP on with runahead enabled\r\n- 71b03e846 System: Refactor rewinding and runahead storage\r\n- 6034ef87a FullscreenUI: Use spin boxes for settings with wide ranges\r\n- 00a01acf6 FullscreenUI: Only apply typed setting values when finished\r\n- afefbc22f FullscreenUI: Delete key when resetting settings instead of writing default\r\n- 27405ce93 FullscreenUI: Allow per-game settings to be set to the default value\r\n- 8f55c87e1 FullscreenUI: Give rewind/runahead their own headings\r\n- 46b01bad0 ImGuiOverlays: Fix crossfade between different aspect ratios\r\n- 33b5e8d02 ImGuiOverlays: Add icon to title text\r\n- 0d36bd525 Core: Warn when running x64 build on ARM64 machines\r\n- f6546e1c2 Android: Update translation strings\r\n- d62be85a3 FullscreenUI: Adjust 'Rewind Here' button background\r\n- 501508852 System: Fix per-game hardcore mode enabled\r\n- ff25cd12b Qt: Add more overclock preset values\r\n- 8c444c3c7 Misc: Clarify conditions for binary distribution\r\n- 273e497f6 CMake: Drop restriction text\r\n- 7fc081a61 Core: Drop AppImage stat() check\r\n- 3375d5c09 GameDB: Fix metadata for Taiho Shichauzo\r\n- 9a1748e28 GameDB: Boot-SPU-Reset for Missland\r\n- 651eff8f8 GameDB: Tighten DMA timing for Ski Air Mix\r\n- 37cc38f84 SPU: Add tests for reverb address wrapping\r\n- 4ca0c55fb Bus: Implement nugget/pcsx GET_RANDOM command\r\n- 7b632eec5 CDImagePBP: Refactor and fix loading issues\r\n- 46fe99443 MemoryCard: Skip redundant saves and saved messages\r\n- 315e918e0 GameDB: ResetSPUOnGameStart for Super Hero Sakusen\r\n- 0a47906d4 SPU: Read RAM to the DMA FIFO at 32 cycles/halfword\r\n- 7766b192e Add `EnableWithWidescreen` and extend \"Auto-enable PGXP patches\" to other patches (#3845)\r\n- 5d851765a Justifier: Fix IRQ lines at display edges and in borders\r\n- 79cf2b606 Justifier: Hide late IRQs from timer 0\r\n- 6ce46f655 Justifier: Remove line end and off-screen frame settings\r\n- 813643c26 GunCon: Treat the borders around the display as off-screen\r\n- ccef2fbc5 GPU: Don't round lightgun position up to the next line\r\n- b8a7c668b GunCon: Don't release a held trigger after shooting off-screen\r\n- 4c11fb688 Cheats: Enable widescreen patches with Stretch To Fill\r\n- 92c8b5512 Cheats: Hold back all overrides from patches needing more RAM/VRAM until reset\r\n- 60e78f097 Settings: Remove UsingPGXPPatches()\r\n- c8aabba9e Qt: Fix recommended value display for speaker layout\r\n- 4006a1083 Qt: Don't display PGXP warning for software renderer\r\n- 91da1086e Mips/Encoder: Fix register field for mthi/mtlo\r\n- dc98bb1d9 CPU/Recompiler: Fix lwl/lwr after a load delay from another block\r\n- 2b513cfc8 MDEC: Charge mono blocks for one block instead of six\r\n- f755b8895 MDEC: Wait for a full DMA block of mono output\r\n- 60f499b65 GameDB: Disable fast forward memory card access for Vagrant Story, increase cdromMaxReadSpeedupCycles for Discworld I/II (#3846)\r\n- f104cc680 Build: Enable whole-program vtables for LTO builds\r\n- 5e09ddb1a CPU/Recompiler: Mark base class as novtable\r\n- 5ff2d3d4c Qt: Refresh the About dialog and animate the duck\r\n- 731cffe7d CMake: Fix license file not being included\r\n- defb4a4e0 Qt: Extract text file dialog helper\r\n- 7b88d104a Misc: Only include third-party code in thirdparty.html\r\n- d42f9713a Cheats: Add dependent patches, exclusive groups and requires-restart\r\n- bd101a2ee Build: Fix ThinLTO linking on macOS\r\n- 1115271ce Qt: Minor polish to cheats/patches pages\r\n- a350e95fc Qt: Add compact mode to ToggleButton\r\n- be6843e72 Qt: Use toggle buttons in cheats page\r\n- 4e65f1d5d Data: Update SDL game controller database\r\n- 30a423a20 CPU/Recompiler: Emulate lo/hi stall after mult/div\r\n- 18d184827 GPU: Approximate drawing costs of axis-aligned quads\r\n- 8d38d72d7 GameDB: Override clock speed for Derby Stallion\r\n- 74465b633 Qt: Fix a couple of stylesheet issues\r\n- 43389254b GameDB: Remove DMA hack for Extreme Snow Break\r\n- d147703f4 System: Guard UpdateOverclock() GPU CRTC sync on not-running-events\r\n- a8e981bee System: Clear frame step request on shutdown\r\n- c1bc38d75 System: Use separate state for resetting\r\n- ae6db6604 GPU/HW: Use generated attribute names\r\n- 1e60d3a2b GPU/HW: Match PSX texture coordinate interpolation at 1x\r\n- 8add9c56d GPU/HW: Round interpolated vertex colours half up\r\n- f3c5dd54f CDROM: Use the requested LBA without waiting for the sector\r\n- 05319bf8d CDROMAsyncReader: Reuse forward and in-flight readahead sectors\r\n- ed0989856 CDImage: Track whether the image reads from a physical device\r\n- 7091e9c4c CDROM: Generate GetlocP responses during physical disc seeks\r\n- 4321cd74b CDImage: Use CDROM_SELECT_SPEED directly on Linux\r\n- abaa03075 CDImage: Remove unused SCSI speed command helpers\r\n- 6a15c42e3 CDImage: Match Windows and macOS drive speed requests to Linux\r\n- 8902e3cf3 CDROM: Add separate readahead setting for physical discs\r\n- 2aef42e89 CDROM: Re-read the disc when retrying a failed physical seek\r\n- dd9e03ff8 CDImage: Default physical drive speed to 4x\r\n- 1db0bcbd0 CDROMAsyncReader: Fix worker exiting immediately after restart\r\n- b50b7f72c CDROMAsyncReader: Only use atomics for state read without the mutex\r\n- 38a00e74b CDROMAsyncReader: Avoid unnecessary condition variable wakeups\r\n- f1891773b CDROMAsyncReader: Stop readahead between sectors for cancels and uncached reads\r\n- eabcf314b CDROMAsyncReader: Drop a seek that hasn't started when cancelling readahead\r\n- 1524396d4 CDROMAsyncReader: Don't treat restarted readahead as idle\r\n- 6d8624bcd CDROMAsyncReader: Keep uncached reads paused across a queued seek\r\n- 0c1abda57 CDROMAsyncReader: Put shared variables on their own cache line\r\n- 2adf2e817 GPU/HW: Fix MSVC truncation warning\r\n- 31f0ec42f Update duckstation-qt_es.ts (#3847)\r\n- 6ac279ed6 GameDB: Enable ResetSPUOnGameStart for GTA\r\n- 30b867eaa GameDB: ResetSPUOnGameStart for Ultraman Tiga & Ultraman Dyna\r\n- 9630c98ee Update duckstation-qt_ru.ts (#3848)",
       "assets": [
         {
           "filename": "DuckStation-arm64.AppImage",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-arm64.AppImage",
-          "sha256": "a2aeaf3ee14d2318e381d91fd2e5a191e49de56ae96350a89c8345d827267151"
+          "sha256": "7c73d3931ae829b0980668a3d90e6a610325c5bdf202250c87f4cf88851e32a9"
         },
         {
           "filename": "DuckStation-armhf.AppImage",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-armhf.AppImage",
-          "sha256": "6cd2f4221ef2ec0c61eaf8059f735e46538197e068964ffbb8e0d630e2d38011"
+          "sha256": "9e32af800a383270e3da5f0dfcd3c5b81db847698580f953efe7d980193ae2b6"
         },
         {
           "filename": "duckstation-mac-release.zip",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-mac-release.zip",
-          "sha256": "6127655b244cba28e7b28bbc4c8d7c07e920caf2fcd820b4d3b968346406c3f2"
+          "sha256": "a1e3838cf1ded2fd5151d24cedb54bc0a56090abfe63e91493676e57cc188ee3"
         },
         {
           "filename": "duckstation-windows-arm64-installer.exe",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-installer.exe",
-          "sha256": "090de69f58b06182f4f0f03b974978f0bca44bbb93d766cfed798fb10dd73eb7"
+          "sha256": "eacd211af3118ee320caeae696c4c6083b7d6272af2ff006fae420f16c7492ef"
         },
         {
           "filename": "duckstation-windows-arm64-release-symbols.7z",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release-symbols.7z",
-          "sha256": "0ff66c71c275a14ba1e43e25fcb6d11c2ce9dd721139a0a14a5a1d55404e09d2"
+          "sha256": "620c3783d8d74b950175dd96df264399d3222520235dac596ea85d7cdaad278e"
         },
         {
           "filename": "duckstation-windows-arm64-release.zip",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release.zip",
-          "sha256": "f5e972b1281a2e5ef98a4b8ba444503713bc37335044d85829dddacfb27f4dc9"
+          "sha256": "8f5c796b0887d614207a02c5e892b23dc61f125ef5289b86411e94b77430b41e"
         },
         {
           "filename": "duckstation-windows-x64-installer.exe",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-installer.exe",
-          "sha256": "b52f63d5c4d2d0a6d204625f84275f57df7062bd619f27cb897bb3eb72001475"
+          "sha256": "80d0393d7dca64a1057f026fb7cfb6d5a4bfc0d9447fe0e453aa159d426faf92"
         },
         {
           "filename": "duckstation-windows-x64-release-symbols.7z",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release-symbols.7z",
-          "sha256": "eadeca47f191c100dfd792cbddfdc0a86239e1dc5be274a7cda63f457dd8be03"
+          "sha256": "0338ab7a2767ee84e15b27ad1646df873a4c5063b35aaa5c52c00f76164cbec9"
         },
         {
           "filename": "duckstation-windows-x64-release.zip",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
-          "sha256": "a412ad40640b2797ae8411971bbe90ea683de685bc8d2956947fe1540a768104"
+          "sha256": "c6053aeb3070496333321bf512e25d9c1a75094625005f904182e20053c54d84"
         },
         {
           "filename": "duckstation-windows-x64-sse2-installer.exe",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-installer.exe",
-          "sha256": "c9d8726559dc0037912cc762eed64896a1a158a70ecf8f5bfa4b2d56d8c4e260"
+          "sha256": "719f078425664688a8c24ce1f52c007ef3c6c9c864cbb5dd749f9da14f4e28b5"
         },
         {
           "filename": "duckstation-windows-x64-sse2-release-symbols.7z",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release-symbols.7z",
-          "sha256": "3d65ee8b45f8696aacadd24483a07fa00a53f0eee6f3f78d1a70824639eb5584"
+          "sha256": "40d98eaeafe070cb5dd1e06475491a2ad0fed32ac176fcee01a044604cb184ef"
         },
         {
           "filename": "duckstation-windows-x64-sse2-release.zip",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release.zip",
-          "sha256": "c0c85bce4ccac3e7f0dbe4888971fd9e1198b6f47797f9205d13f239335259c3"
+          "sha256": "9b6a9fefd3cf3ebf6505cf4facb8d0b2323c7158c1bb47c2f9f6995ba6b47401"
         },
         {
           "filename": "DuckStation-x64-SSE2.AppImage",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64-SSE2.AppImage",
-          "sha256": "f5b98765f581c55257bb4cc9da207044ce85cafc9ce27437afbe7d7264af6917"
+          "sha256": "76d7d028941b6433a4848d28fa12d50c146c60a7284f1a4e44d2226657b5664a"
         },
         {
           "filename": "DuckStation-x64.AppImage",
           "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64.AppImage",
-          "sha256": "eacdc8677bf22897645f2969c97f1411da577d7117fd634fc2824b13926f8026"
+          "sha256": "14147d0dde7634f154a5ae407f738e50e08ba6b4b6d7d374c032b9a155d5f8ef"
         }
       ],
       "source_type": "github",
