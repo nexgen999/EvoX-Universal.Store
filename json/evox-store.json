@@ -1,6 +1,6 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-12-19T11:47:29.812458Z",
+  "updated_at": "2026-12-19T16:52:32.640652Z",
   "store": [
     {
       "category": "html_test",
@@ -208,7 +208,7 @@
             {
               "filename": "emulationstation-de",
               "url": "https://gitlab.com/es-de/emulationstation-de",
-              "sha256": "aea4e1402f2b91d49006278fe5794bc44808090db3169e59f08d8df3a386cd14"
+              "sha256": "a092532a7e1955d755e292890f61a3568927d6fb6a2f313189da5ead7666ebc4"
             }
           ],
           "source_type": "gitlab",
@@ -274,7 +274,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "ff30983ec026039bd1e30810b0c3073da09d30e5b5274e3fd8980730f12dce1b"
+              "sha256": "26eff3d44066e77b034e286be0da4a7bc6c2518e5096f51b3745254688daf0b7"
             }
           ],
           "source_type": "forgejo",
@@ -289,7 +289,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": "7f48e7da8eaa417def750eed38f3df822bc156efc91253203551fefb4ce02d15"
+              "sha256": "23bd80ecda0d0f8f9fe817d09d56d173fae7ff493c83a0902c68cb93369a92ec"
             }
           ],
           "source_type": "forgejo",
