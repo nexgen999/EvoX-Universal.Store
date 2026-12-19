@@ -47,6 +47,12 @@ Le fichier `config.json` permet de personnaliser l'interface web du Store sans t
 <!-- START_APP_LIST -->
 | Catégorie | Sous-catégorie | Application | Version |
 | :--- | :--- | :--- | :--- |
+| html_test | html_test | retroarch_windows_nightly | v1.0 |
+| github_test | github_test | flycast | v2.7 |
+| github_test | github_test | flycast-dojo | dojo-7.10 |
+| github_test | github_test | duckstation | latest |
+| forgejo_test | forgejo_test | elf-arsenal | v1.6.23 |
+| gitlab_test | gitlab_test | emulationstation-de | v1.0 |
 | Switch-Emu | Switch-Emu | Citron-neo_windows-nightly | v1.0 |
 | Switch-Emu | Switch-Emu | Citron-neo_android-nightly | v1.0 |
 | Switch-Emu | Switch-Emu | Ryujinx-Nextendo | v1.0 |
@@ -54,12 +60,6 @@ Le fichier `config.json` permet de personnaliser l'interface web du Store sans t
 | Switch-Emu | Switch-Emu | Kenji-NX | v1.0 |
 | Switch-Emu | Switch-Emu | eden-stable | v0.2.1 |
 | Switch-Emu | Switch-Emu | eden-nightly | v1797395179.3726c5790d |
-| forgejo_test | forgejo_test | elf-arsenal | v1.6.23 |
-| gitlab_test | gitlab_test | emulationstation-de | v1.0 |
-| html_test | html_test | retroarch_windows_nightly | v1.0 |
-| github_test | github_test | flycast | v2.7 |
-| github_test | github_test | flycast-dojo | dojo-7.10 |
-| github_test | github_test | duckstation | latest |
 
 <!-- END_APP_LIST -->
 

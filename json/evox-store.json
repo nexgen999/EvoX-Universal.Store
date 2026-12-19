@@ -1,7 +1,221 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-12-19T04:48:20.388385Z",
+  "updated_at": "2026-12-19T11:47:29.812458Z",
   "store": [
+    {
+      "category": "html_test",
+      "subcategory": "html_test",
+      "apps": [
+        {
+          "name": "retroarch_windows_nightly",
+          "description": "retroarch",
+          "version": "v1.0",
+          "release_notes": "Fichier direct",
+          "assets": [
+            {
+              "filename": "RetroArch-Win64-setup.exe",
+              "url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe",
+              "sha256": "6c41f676093a9749bdfd6d1e28f0b4a3c15a9736ec748c56b0cdc519c7b1bae7"
+            }
+          ],
+          "source_type": "generic",
+          "repo_url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe"
+        }
+      ]
+    },
+    {
+      "category": "github_test",
+      "subcategory": "github_test",
+      "apps": [
+        {
+          "name": "flycast",
+          "description": "Flycast is a multi-platform Sega Dreamcast, Naomi, Naomi 2, and Atomiswave emulator",
+          "version": "v2.7",
+          "release_notes": "## New features\r\n* Frame rate detection and pacing\r\n* Localization (fr, hu, jp, pt_BR, sv)\r\n* Multiscreen support for Airline Pilot, Sega Strike Fighter and Derby Owners Club\r\n* Improved modem emulation\r\n* improved DreamPicoPort and DreamPotato support by @RikkiGibson, @Tails86 and @nexus382\r\n* Android: Google Auto Backup support for VMU saves and non-volatile memory\r\n\r\n## Fixed Games\r\n* Airline Pilot (Naomi, multiscreen)\r\n* Cyber Troopers Virtual-On: Oratorio Tangram (JP, online features)\r\n* Derby Owners Club (new)\r\n* Dinosaur King (ZH, new)\r\n* DreamParaPara by @dakrk (new)\r\n* F355 Challenge (JP, online features)\r\n* Fish Life (new)\r\n* Love & Berry 3 (ZH, new)\r\n* NFL 2K1, NFL 2K2, NBA 2K1, NBA 2K2 (freeze)\r\n* Power Smash (online lag)\r\n* Rune Jade (online features)\r\n* Samba de Amigo (Naomi, inputs)\r\n* Sega Strike Fighter (Naomi, multiscreen)\r\n\r\n## New Contributors\r\n* @Windsurf7 made their first contribution in https://github.com/flyinghead/flycast/pull/2229\r\n* @Kyuyrii made their first contribution in https://github.com/flyinghead/flycast/pull/2236\r\n* @eadmaster made their first contribution in https://github.com/flyinghead/flycast/pull/2252\r\n* @PLCodingStuff made their first contribution in https://github.com/flyinghead/flycast/pull/2274\r\n* @marcgardent made their first contribution in https://github.com/flyinghead/flycast/pull/2318\r\n* @AurisDSP made their first contribution in https://github.com/flyinghead/flycast/pull/2333\r\n* @engdyn made their first contribution in https://github.com/flyinghead/flycast/pull/2383\r\n\r\n**Full Changelog**: https://github.com/flyinghead/flycast/compare/v2.6...v2.7",
+          "assets": [
+            {
+              "filename": "flycast-2.7.apk",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.apk",
+              "sha256": "1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00"
+            },
+            {
+              "filename": "flycast-2.7.appx",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.appx",
+              "sha256": "8b6f42e19577526366805c027afab2431af1a7aa71d7b068d9c7adb51441eae6"
+            },
+            {
+              "filename": "flycast-2.7.nro",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.nro",
+              "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678"
+            },
+            {
+              "filename": "flycast-macOS-2.7.zip",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-macOS-2.7.zip",
+              "sha256": "dbd59cb88f52a95ea4de90693bb4ac156530452d5457f2cc4f656fdfd242fc26"
+            },
+            {
+              "filename": "flycast-win64-2.7.zip",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-win64-2.7.zip",
+              "sha256": "7edf489ba6b3053703a18ce8233767eb71a2d89e4bda0421b312c2167a739161"
+            },
+            {
+              "filename": "flycast-x86_64-2.7.AppImage",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-x86_64-2.7.AppImage",
+              "sha256": "5b9f8a636a6acb8446bc78fe96650d8cb8233ac9f8ce69665dab3f39a1cbaae1"
+            }
+          ],
+          "source_type": "github",
+          "repo_url": "https://github.com/flyinghead/flycast"
+        },
+        {
+          "name": "flycast-dojo",
+          "description": "Flycast Dojo is a fork of Flycast, a multi-platform Sega Dreamcast, Naomi and Atomiswave emulator derived from Reicast, with a focus on netplay features and replay",
+          "version": "dojo-7.10",
+          "release_notes": "Automated release with builds for Windows, Linux, and macOS.\n\n**Full Changelog**: https://github.com/blueminder/flycast-dojo/compare/dojo-7.9...dojo-7.10",
+          "assets": [
+            {
+              "filename": "flycast-dojo-linux.zip",
+              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-linux.zip",
+              "sha256": "d4cc0e6133f142cbe0a6344f92e28289226b6e246c6d1554bee734283e7ea63a"
+            },
+            {
+              "filename": "flycast-dojo-windows.zip",
+              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-windows.zip",
+              "sha256": "3877d86b5200b00992d7c95ecb2e51be23f7357b07161e5f9b52ea64b9863212"
+            },
+            {
+              "filename": "flycast.app.zip",
+              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast.app.zip",
+              "sha256": "5d9e22d2977c700fb0fee15412d023008a7aad5e17ff038277fcad5eba6023e3"
+            }
+          ],
+          "source_type": "github",
+          "repo_url": "https://github.com/blueminder/flycast-dojo"
+        },
+        {
+          "name": "duckstation",
+          "description": "DuckStation - PlayStation 1, aka. PSX Emulator",
+          "version": "latest",
+          "release_notes": "## Commits\r\n- c01e4e8e5 CPU/CodeCache: Predictively backpatch loadstores within the same block\r\n- 858b4ac1d Settings: Replace DisplayExclusiveFullscreenControl with SettingOverrideMode\r\n- 1f21e9c9b Settings: Make disable-mailbox-presentation a three-way setting\r\n- 7988e53a8 System: Fall back to mailbox when FIFO repeatedly misses vblank\r\n- 6328e9e59 Settings: Reduce padding in struct\r\n- a27f57e14 Qt: Update label enable state for rewind as well\r\n- 1e9f1a5c9 PostProcessing/Slang: Use the stage viewport for uniforms and presentation\r\n- da57af166 PostProcessing/Slang: Draw unscaled final pass at viewport size\r\n- 76a5dab7d GPU/HW: Limit FMV chroma smoothing to 24-bit scanout\r\n- 75942fc87 GPU: Add 100hz/120hz frame rate modes\r\n- e714fd4d9 Cheats: Fix a lower CPU clock override overriding a higher value\r\n- 0e5df74ed GPU: Reduce Lanczos ringing and reuse axis weights\r\n- 3fdebf60d GPU: Add edge-directed display scaling\r\n- dc5be3c39 GPU: Guide FMV chroma smoothing with full-resolution luma\r\n- 481d3d0db GPU: Add adaptive deblocking for 24-bit MDEC video\r\n- 1c1833ad7 Qt: Slight movement on some graphics options\r\n- ff5e51b68 Atualização Português do Brasil (#3843)\r\n- e4688d686 FullscreenUI: Slightly reduce pause menu item spacing\r\n- 2c7a30497 GPUBackend: Fix black line at edge of save state screenshots\r\n- ca7795fb0 Pad: Fix stale memory card backup after loading state with runahead\r\n- 34b31b4d2 Hotkeys: Fix crash when toggling PGXP on with runahead enabled\r\n- 71b03e846 System: Refactor rewinding and runahead storage\r\n- 6034ef87a FullscreenUI: Use spin boxes for settings with wide ranges\r\n- 00a01acf6 FullscreenUI: Only apply typed setting values when finished\r\n- afefbc22f FullscreenUI: Delete key when resetting settings instead of writing default\r\n- 27405ce93 FullscreenUI: Allow per-game settings to be set to the default value\r\n- 8f55c87e1 FullscreenUI: Give rewind/runahead their own headings\r\n- 46b01bad0 ImGuiOverlays: Fix crossfade between different aspect ratios\r\n- 33b5e8d02 ImGuiOverlays: Add icon to title text\r\n- 0d36bd525 Core: Warn when running x64 build on ARM64 machines\r\n- f6546e1c2 Android: Update translation strings\r\n- d62be85a3 FullscreenUI: Adjust 'Rewind Here' button background\r\n- 501508852 System: Fix per-game hardcore mode enabled\r\n- ff25cd12b Qt: Add more overclock preset values\r\n- 8c444c3c7 Misc: Clarify conditions for binary distribution\r\n- 273e497f6 CMake: Drop restriction text\r\n- 7fc081a61 Core: Drop AppImage stat() check\r\n- 3375d5c09 GameDB: Fix metadata for Taiho Shichauzo\r\n- 9a1748e28 GameDB: Boot-SPU-Reset for Missland\r\n- 651eff8f8 GameDB: Tighten DMA timing for Ski Air Mix\r\n- 37cc38f84 SPU: Add tests for reverb address wrapping\r\n- 4ca0c55fb Bus: Implement nugget/pcsx GET_RANDOM command\r\n- 7b632eec5 CDImagePBP: Refactor and fix loading issues\r\n- 46fe99443 MemoryCard: Skip redundant saves and saved messages\r\n- 315e918e0 GameDB: ResetSPUOnGameStart for Super Hero Sakusen\r\n- 0a47906d4 SPU: Read RAM to the DMA FIFO at 32 cycles/halfword\r\n- 7766b192e Add `EnableWithWidescreen` and extend \"Auto-enable PGXP patches\" to other patches (#3845)\r\n- 5d851765a Justifier: Fix IRQ lines at display edges and in borders\r\n- 79cf2b606 Justifier: Hide late IRQs from timer 0\r\n- 6ce46f655 Justifier: Remove line end and off-screen frame settings\r\n- 813643c26 GunCon: Treat the borders around the display as off-screen\r\n- ccef2fbc5 GPU: Don't round lightgun position up to the next line\r\n- b8a7c668b GunCon: Don't release a held trigger after shooting off-screen\r\n- 4c11fb688 Cheats: Enable widescreen patches with Stretch To Fill\r\n- 92c8b5512 Cheats: Hold back all overrides from patches needing more RAM/VRAM until reset\r\n- 60e78f097 Settings: Remove UsingPGXPPatches()\r\n- c8aabba9e Qt: Fix recommended value display for speaker layout\r\n- 4006a1083 Qt: Don't display PGXP warning for software renderer\r\n- 91da1086e Mips/Encoder: Fix register field for mthi/mtlo\r\n- dc98bb1d9 CPU/Recompiler: Fix lwl/lwr after a load delay from another block\r\n- 2b513cfc8 MDEC: Charge mono blocks for one block instead of six\r\n- f755b8895 MDEC: Wait for a full DMA block of mono output\r\n- 60f499b65 GameDB: Disable fast forward memory card access for Vagrant Story, increase cdromMaxReadSpeedupCycles for Discworld I/II (#3846)\r\n- f104cc680 Build: Enable whole-program vtables for LTO builds\r\n- 5e09ddb1a CPU/Recompiler: Mark base class as novtable\r\n- 5ff2d3d4c Qt: Refresh the About dialog and animate the duck\r\n- 731cffe7d CMake: Fix license file not being included\r\n- defb4a4e0 Qt: Extract text file dialog helper\r\n- 7b88d104a Misc: Only include third-party code in thirdparty.html\r\n- d42f9713a Cheats: Add dependent patches, exclusive groups and requires-restart\r\n- bd101a2ee Build: Fix ThinLTO linking on macOS\r\n- 1115271ce Qt: Minor polish to cheats/patches pages\r\n- a350e95fc Qt: Add compact mode to ToggleButton\r\n- be6843e72 Qt: Use toggle buttons in cheats page\r\n- 4e65f1d5d Data: Update SDL game controller database\r\n- 30a423a20 CPU/Recompiler: Emulate lo/hi stall after mult/div\r\n- 18d184827 GPU: Approximate drawing costs of axis-aligned quads\r\n- 8d38d72d7 GameDB: Override clock speed for Derby Stallion\r\n- 74465b633 Qt: Fix a couple of stylesheet issues\r\n- 43389254b GameDB: Remove DMA hack for Extreme Snow Break\r\n- d147703f4 System: Guard UpdateOverclock() GPU CRTC sync on not-running-events\r\n- a8e981bee System: Clear frame step request on shutdown\r\n- c1bc38d75 System: Use separate state for resetting\r\n- ae6db6604 GPU/HW: Use generated attribute names\r\n- 1e60d3a2b GPU/HW: Match PSX texture coordinate interpolation at 1x\r\n- 8add9c56d GPU/HW: Round interpolated vertex colours half up\r\n- f3c5dd54f CDROM: Use the requested LBA without waiting for the sector\r\n- 05319bf8d CDROMAsyncReader: Reuse forward and in-flight readahead sectors\r\n- ed0989856 CDImage: Track whether the image reads from a physical device\r\n- 7091e9c4c CDROM: Generate GetlocP responses during physical disc seeks\r\n- 4321cd74b CDImage: Use CDROM_SELECT_SPEED directly on Linux\r\n- abaa03075 CDImage: Remove unused SCSI speed command helpers\r\n- 6a15c42e3 CDImage: Match Windows and macOS drive speed requests to Linux\r\n- 8902e3cf3 CDROM: Add separate readahead setting for physical discs\r\n- 2aef42e89 CDROM: Re-read the disc when retrying a failed physical seek\r\n- dd9e03ff8 CDImage: Default physical drive speed to 4x\r\n- 1db0bcbd0 CDROMAsyncReader: Fix worker exiting immediately after restart\r\n- b50b7f72c CDROMAsyncReader: Only use atomics for state read without the mutex\r\n- 38a00e74b CDROMAsyncReader: Avoid unnecessary condition variable wakeups\r\n- f1891773b CDROMAsyncReader: Stop readahead between sectors for cancels and uncached reads\r\n- eabcf314b CDROMAsyncReader: Drop a seek that hasn't started when cancelling readahead\r\n- 1524396d4 CDROMAsyncReader: Don't treat restarted readahead as idle\r\n- 6d8624bcd CDROMAsyncReader: Keep uncached reads paused across a queued seek\r\n- 0c1abda57 CDROMAsyncReader: Put shared variables on their own cache line\r\n- 2adf2e817 GPU/HW: Fix MSVC truncation warning\r\n- 31f0ec42f Update duckstation-qt_es.ts (#3847)\r\n- 6ac279ed6 GameDB: Enable ResetSPUOnGameStart for GTA\r\n- 30b867eaa GameDB: ResetSPUOnGameStart for Ultraman Tiga & Ultraman Dyna\r\n- 9630c98ee Update duckstation-qt_ru.ts (#3848)",
+          "assets": [
+            {
+              "filename": "DuckStation-arm64.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-arm64.AppImage",
+              "sha256": "7c73d3931ae829b0980668a3d90e6a610325c5bdf202250c87f4cf88851e32a9"
+            },
+            {
+              "filename": "DuckStation-armhf.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-armhf.AppImage",
+              "sha256": "9e32af800a383270e3da5f0dfcd3c5b81db847698580f953efe7d980193ae2b6"
+            },
+            {
+              "filename": "duckstation-mac-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-mac-release.zip",
+              "sha256": "a1e3838cf1ded2fd5151d24cedb54bc0a56090abfe63e91493676e57cc188ee3"
+            },
+            {
+              "filename": "duckstation-windows-arm64-installer.exe",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-installer.exe",
+              "sha256": "eacd211af3118ee320caeae696c4c6083b7d6272af2ff006fae420f16c7492ef"
+            },
+            {
+              "filename": "duckstation-windows-arm64-release-symbols.7z",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release-symbols.7z",
+              "sha256": "620c3783d8d74b950175dd96df264399d3222520235dac596ea85d7cdaad278e"
+            },
+            {
+              "filename": "duckstation-windows-arm64-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release.zip",
+              "sha256": "8f5c796b0887d614207a02c5e892b23dc61f125ef5289b86411e94b77430b41e"
+            },
+            {
+              "filename": "duckstation-windows-x64-installer.exe",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-installer.exe",
+              "sha256": "80d0393d7dca64a1057f026fb7cfb6d5a4bfc0d9447fe0e453aa159d426faf92"
+            },
+            {
+              "filename": "duckstation-windows-x64-release-symbols.7z",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release-symbols.7z",
+              "sha256": "0338ab7a2767ee84e15b27ad1646df873a4c5063b35aaa5c52c00f76164cbec9"
+            },
+            {
+              "filename": "duckstation-windows-x64-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
+              "sha256": "c6053aeb3070496333321bf512e25d9c1a75094625005f904182e20053c54d84"
+            },
+            {
+              "filename": "duckstation-windows-x64-sse2-installer.exe",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-installer.exe",
+              "sha256": "719f078425664688a8c24ce1f52c007ef3c6c9c864cbb5dd749f9da14f4e28b5"
+            },
+            {
+              "filename": "duckstation-windows-x64-sse2-release-symbols.7z",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release-symbols.7z",
+              "sha256": "40d98eaeafe070cb5dd1e06475491a2ad0fed32ac176fcee01a044604cb184ef"
+            },
+            {
+              "filename": "duckstation-windows-x64-sse2-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release.zip",
+              "sha256": "9b6a9fefd3cf3ebf6505cf4facb8d0b2323c7158c1bb47c2f9f6995ba6b47401"
+            },
+            {
+              "filename": "DuckStation-x64-SSE2.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64-SSE2.AppImage",
+              "sha256": "76d7d028941b6433a4848d28fa12d50c146c60a7284f1a4e44d2226657b5664a"
+            },
+            {
+              "filename": "DuckStation-x64.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64.AppImage",
+              "sha256": "14147d0dde7634f154a5ae407f738e50e08ba6b4b6d7d374c032b9a155d5f8ef"
+            }
+          ],
+          "source_type": "github",
+          "repo_url": "https://github.com/stenzek/duckstation"
+        }
+      ]
+    },
+    {
+      "category": "forgejo_test",
+      "subcategory": "forgejo_test",
+      "apps": [
+        {
+          "name": "elf-arsenal",
+          "description": "elf-arsenal",
+          "version": "v1.6.23",
+          "release_notes": "Firmware coverage, a PKG installer that takes links, and a download queue that\r\nstops hiding what it is doing.\r\n\r\n## PKG Installer\r\n\r\n**Install from a link.** Paste URLs one per line, or give it the address of a\r\npage that lists them — an archive.org item, an open directory index, anything\r\nthat is just anchors — and the console reads that page and hands back the .pkg\r\nlinks to pick from. Doing the fetch on the console also sidesteps the CORS\r\nrefusals a browser would hit. Links go on a queue with a single worker, since\r\ninstalls serialise down there anyway; it reports per-item state and refuses\r\nduplicates that are still pending.\r\n\r\n## Firmware coverage\r\n\r\nEvery payload is rebuilt against the current SDK, so all of them now carry the\r\nfull 3.00–13.60 dispatch. zftpd was the one that mattered: it stopped at 10.60\r\nand was reachable from the FTP daemon switch. The firmware check that catches\r\nthis now also runs on the argv spawn path, which was skipping it.\r\n\r\nThe ShellCore PPR patch gains tables for **6.50** and **10.60**, taking it to 50\r\nof 51 firmwares — only 9.05 is missing, and no image for it exists to derive one\r\nfrom. Both new tables were carried over from neighbouring firmwares rather than\r\nread off a console; `tools/verify-firmware-tables.py` checks every table against\r\na real firmware image and all 51 pass, 561 sites, nothing failing. The same tool\r\nverifies kmonitor's kernel offsets against decrypted kernels — 51 of 52.\r\n\r\n**The patcher now looks before it writes.** Each entry replaces a specific\r\ninstruction, and nothing checked that the instruction was there; an offset that\r\ndid not describe the running build was written anyway. Anything unexpected is\r\nskipped now, which is also what makes a derived table safe to ship.\r\n\r\n",
+          "assets": [
+            {
+              "filename": "elf-arsenal.elf",
+              "url": "https://git.etawen.dev/soniciso/elf-arsenal/releases/download/v1.6.23/elf-arsenal.elf",
+              "sha256": ""
+            }
+          ],
+          "source_type": "forgejo",
+          "repo_url": "https://git.etawen.dev/soniciso/elf-arsenal"
+        }
+      ]
+    },
+    {
+      "category": "gitlab_test",
+      "subcategory": "gitlab_test",
+      "apps": [
+        {
+          "name": "emulationstation-de",
+          "description": "ES-DE",
+          "version": "v1.0",
+          "release_notes": "Fichier direct",
+          "assets": [
+            {
+              "filename": "emulationstation-de",
+              "url": "https://gitlab.com/es-de/emulationstation-de",
+              "sha256": "aea4e1402f2b91d49006278fe5794bc44808090db3169e59f08d8df3a386cd14"
+            }
+          ],
+          "source_type": "gitlab",
+          "repo_url": "https://gitlab.com/es-de/emulationstation-de"
+        }
+      ]
+    },
     {
       "category": "Switch-Emu",
       "subcategory": "Switch-Emu",
@@ -60,7 +274,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "cb379e7fd20bbf012c8b60fecd02728935563413bbdd6137d2dbff056c219ecc"
+              "sha256": "ff30983ec026039bd1e30810b0c3073da09d30e5b5274e3fd8980730f12dce1b"
             }
           ],
           "source_type": "forgejo",
@@ -75,7 +289,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": "06b67e6a46d0746f040a90e3be2081cb0383a9157626cd07d324a439eaf07a5d"
+              "sha256": "7f48e7da8eaa417def750eed38f3df822bc156efc91253203551fefb4ce02d15"
             }
           ],
           "source_type": "forgejo",
@@ -280,220 +494,6 @@
           ],
           "source_type": "forgejo",
           "repo_url": "https://git.eden-emu.dev/eden-ci/nightly"
-        }
-      ]
-    },
-    {
-      "category": "forgejo_test",
-      "subcategory": "forgejo_test",
-      "apps": [
-        {
-          "name": "elf-arsenal",
-          "description": "elf-arsenal",
-          "version": "v1.6.23",
-          "release_notes": "Firmware coverage, a PKG installer that takes links, and a download queue that\r\nstops hiding what it is doing.\r\n\r\n## PKG Installer\r\n\r\n**Install from a link.** Paste URLs one per line, or give it the address of a\r\npage that lists them — an archive.org item, an open directory index, anything\r\nthat is just anchors — and the console reads that page and hands back the .pkg\r\nlinks to pick from. Doing the fetch on the console also sidesteps the CORS\r\nrefusals a browser would hit. Links go on a queue with a single worker, since\r\ninstalls serialise down there anyway; it reports per-item state and refuses\r\nduplicates that are still pending.\r\n\r\n## Firmware coverage\r\n\r\nEvery payload is rebuilt against the current SDK, so all of them now carry the\r\nfull 3.00–13.60 dispatch. zftpd was the one that mattered: it stopped at 10.60\r\nand was reachable from the FTP daemon switch. The firmware check that catches\r\nthis now also runs on the argv spawn path, which was skipping it.\r\n\r\nThe ShellCore PPR patch gains tables for **6.50** and **10.60**, taking it to 50\r\nof 51 firmwares — only 9.05 is missing, and no image for it exists to derive one\r\nfrom. Both new tables were carried over from neighbouring firmwares rather than\r\nread off a console; `tools/verify-firmware-tables.py` checks every table against\r\na real firmware image and all 51 pass, 561 sites, nothing failing. The same tool\r\nverifies kmonitor's kernel offsets against decrypted kernels — 51 of 52.\r\n\r\n**The patcher now looks before it writes.** Each entry replaces a specific\r\ninstruction, and nothing checked that the instruction was there; an offset that\r\ndid not describe the running build was written anyway. Anything unexpected is\r\nskipped now, which is also what makes a derived table safe to ship.\r\n\r\n",
-          "assets": [
-            {
-              "filename": "elf-arsenal.elf",
-              "url": "https://git.etawen.dev/soniciso/elf-arsenal/releases/download/v1.6.23/elf-arsenal.elf",
-              "sha256": ""
-            }
-          ],
-          "source_type": "forgejo",
-          "repo_url": "https://git.etawen.dev/soniciso/elf-arsenal"
-        }
-      ]
-    },
-    {
-      "category": "gitlab_test",
-      "subcategory": "gitlab_test",
-      "apps": [
-        {
-          "name": "emulationstation-de",
-          "description": "ES-DE",
-          "version": "v1.0",
-          "release_notes": "Fichier direct",
-          "assets": [
-            {
-              "filename": "emulationstation-de",
-              "url": "https://gitlab.com/es-de/emulationstation-de",
-              "sha256": "f1fd9d3a49f0579548475951837b76878c72b4970a17a57146caf1bc105ba031"
-            }
-          ],
-          "source_type": "gitlab",
-          "repo_url": "https://gitlab.com/es-de/emulationstation-de"
-        }
-      ]
-    },
-    {
-      "category": "html_test",
-      "subcategory": "html_test",
-      "apps": [
-        {
-          "name": "retroarch_windows_nightly",
-          "description": "retroarch",
-          "version": "v1.0",
-          "release_notes": "Fichier direct",
-          "assets": [
-            {
-              "filename": "RetroArch-Win64-setup.exe",
-              "url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe",
-              "sha256": "6c41f676093a9749bdfd6d1e28f0b4a3c15a9736ec748c56b0cdc519c7b1bae7"
-            }
-          ],
-          "source_type": "generic",
-          "repo_url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe"
-        }
-      ]
-    },
-    {
-      "category": "github_test",
-      "subcategory": "github_test",
-      "apps": [
-        {
-          "name": "flycast",
-          "description": "Flycast is a multi-platform Sega Dreamcast, Naomi, Naomi 2, and Atomiswave emulator",
-          "version": "v2.7",
-          "release_notes": "## New features\r\n* Frame rate detection and pacing\r\n* Localization (fr, hu, jp, pt_BR, sv)\r\n* Multiscreen support for Airline Pilot, Sega Strike Fighter and Derby Owners Club\r\n* Improved modem emulation\r\n* improved DreamPicoPort and DreamPotato support by @RikkiGibson, @Tails86 and @nexus382\r\n* Android: Google Auto Backup support for VMU saves and non-volatile memory\r\n\r\n## Fixed Games\r\n* Airline Pilot (Naomi, multiscreen)\r\n* Cyber Troopers Virtual-On: Oratorio Tangram (JP, online features)\r\n* Derby Owners Club (new)\r\n* Dinosaur King (ZH, new)\r\n* DreamParaPara by @dakrk (new)\r\n* F355 Challenge (JP, online features)\r\n* Fish Life (new)\r\n* Love & Berry 3 (ZH, new)\r\n* NFL 2K1, NFL 2K2, NBA 2K1, NBA 2K2 (freeze)\r\n* Power Smash (online lag)\r\n* Rune Jade (online features)\r\n* Samba de Amigo (Naomi, inputs)\r\n* Sega Strike Fighter (Naomi, multiscreen)\r\n\r\n## New Contributors\r\n* @Windsurf7 made their first contribution in https://github.com/flyinghead/flycast/pull/2229\r\n* @Kyuyrii made their first contribution in https://github.com/flyinghead/flycast/pull/2236\r\n* @eadmaster made their first contribution in https://github.com/flyinghead/flycast/pull/2252\r\n* @PLCodingStuff made their first contribution in https://github.com/flyinghead/flycast/pull/2274\r\n* @marcgardent made their first contribution in https://github.com/flyinghead/flycast/pull/2318\r\n* @AurisDSP made their first contribution in https://github.com/flyinghead/flycast/pull/2333\r\n* @engdyn made their first contribution in https://github.com/flyinghead/flycast/pull/2383\r\n\r\n**Full Changelog**: https://github.com/flyinghead/flycast/compare/v2.6...v2.7",
-          "assets": [
-            {
-              "filename": "flycast-2.7.apk",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.apk",
-              "sha256": "1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00"
-            },
-            {
-              "filename": "flycast-2.7.appx",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.appx",
-              "sha256": "8b6f42e19577526366805c027afab2431af1a7aa71d7b068d9c7adb51441eae6"
-            },
-            {
-              "filename": "flycast-2.7.nro",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.nro",
-              "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678"
-            },
-            {
-              "filename": "flycast-macOS-2.7.zip",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-macOS-2.7.zip",
-              "sha256": "dbd59cb88f52a95ea4de90693bb4ac156530452d5457f2cc4f656fdfd242fc26"
-            },
-            {
-              "filename": "flycast-win64-2.7.zip",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-win64-2.7.zip",
-              "sha256": "7edf489ba6b3053703a18ce8233767eb71a2d89e4bda0421b312c2167a739161"
-            },
-            {
-              "filename": "flycast-x86_64-2.7.AppImage",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-x86_64-2.7.AppImage",
-              "sha256": "5b9f8a636a6acb8446bc78fe96650d8cb8233ac9f8ce69665dab3f39a1cbaae1"
-            }
-          ],
-          "source_type": "github",
-          "repo_url": "https://github.com/flyinghead/flycast"
-        },
-        {
-          "name": "flycast-dojo",
-          "description": "Flycast Dojo is a fork of Flycast, a multi-platform Sega Dreamcast, Naomi and Atomiswave emulator derived from Reicast, with a focus on netplay features and replay",
-          "version": "dojo-7.10",
-          "release_notes": "Automated release with builds for Windows, Linux, and macOS.\n\n**Full Changelog**: https://github.com/blueminder/flycast-dojo/compare/dojo-7.9...dojo-7.10",
-          "assets": [
-            {
-              "filename": "flycast-dojo-linux.zip",
-              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-linux.zip",
-              "sha256": "d4cc0e6133f142cbe0a6344f92e28289226b6e246c6d1554bee734283e7ea63a"
-            },
-            {
-              "filename": "flycast-dojo-windows.zip",
-              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-windows.zip",
-              "sha256": "3877d86b5200b00992d7c95ecb2e51be23f7357b07161e5f9b52ea64b9863212"
-            },
-            {
-              "filename": "flycast.app.zip",
-              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast.app.zip",
-              "sha256": "5d9e22d2977c700fb0fee15412d023008a7aad5e17ff038277fcad5eba6023e3"
-            }
-          ],
-          "source_type": "github",
-          "repo_url": "https://github.com/blueminder/flycast-dojo"
-        },
-        {
-          "name": "duckstation",
-          "description": "DuckStation - PlayStation 1, aka. PSX Emulator",
-          "version": "latest",
-          "release_notes": "## Commits\r\n- c01e4e8e5 CPU/CodeCache: Predictively backpatch loadstores within the same block\r\n- 858b4ac1d Settings: Replace DisplayExclusiveFullscreenControl with SettingOverrideMode\r\n- 1f21e9c9b Settings: Make disable-mailbox-presentation a three-way setting\r\n- 7988e53a8 System: Fall back to mailbox when FIFO repeatedly misses vblank\r\n- 6328e9e59 Settings: Reduce padding in struct\r\n- a27f57e14 Qt: Update label enable state for rewind as well\r\n- 1e9f1a5c9 PostProcessing/Slang: Use the stage viewport for uniforms and presentation\r\n- da57af166 PostProcessing/Slang: Draw unscaled final pass at viewport size\r\n- 76a5dab7d GPU/HW: Limit FMV chroma smoothing to 24-bit scanout\r\n- 75942fc87 GPU: Add 100hz/120hz frame rate modes\r\n- e714fd4d9 Cheats: Fix a lower CPU clock override overriding a higher value\r\n- 0e5df74ed GPU: Reduce Lanczos ringing and reuse axis weights\r\n- 3fdebf60d GPU: Add edge-directed display scaling\r\n- dc5be3c39 GPU: Guide FMV chroma smoothing with full-resolution luma\r\n- 481d3d0db GPU: Add adaptive deblocking for 24-bit MDEC video\r\n- 1c1833ad7 Qt: Slight movement on some graphics options\r\n- ff5e51b68 Atualização Português do Brasil (#3843)\r\n- e4688d686 FullscreenUI: Slightly reduce pause menu item spacing\r\n- 2c7a30497 GPUBackend: Fix black line at edge of save state screenshots\r\n- ca7795fb0 Pad: Fix stale memory card backup after loading state with runahead\r\n- 34b31b4d2 Hotkeys: Fix crash when toggling PGXP on with runahead enabled\r\n- 71b03e846 System: Refactor rewinding and runahead storage\r\n- 6034ef87a FullscreenUI: Use spin boxes for settings with wide ranges\r\n- 00a01acf6 FullscreenUI: Only apply typed setting values when finished\r\n- afefbc22f FullscreenUI: Delete key when resetting settings instead of writing default\r\n- 27405ce93 FullscreenUI: Allow per-game settings to be set to the default value\r\n- 8f55c87e1 FullscreenUI: Give rewind/runahead their own headings\r\n- 46b01bad0 ImGuiOverlays: Fix crossfade between different aspect ratios\r\n- 33b5e8d02 ImGuiOverlays: Add icon to title text\r\n- 0d36bd525 Core: Warn when running x64 build on ARM64 machines\r\n- f6546e1c2 Android: Update translation strings\r\n- d62be85a3 FullscreenUI: Adjust 'Rewind Here' button background\r\n- 501508852 System: Fix per-game hardcore mode enabled\r\n- ff25cd12b Qt: Add more overclock preset values\r\n- 8c444c3c7 Misc: Clarify conditions for binary distribution\r\n- 273e497f6 CMake: Drop restriction text\r\n- 7fc081a61 Core: Drop AppImage stat() check\r\n- 3375d5c09 GameDB: Fix metadata for Taiho Shichauzo\r\n- 9a1748e28 GameDB: Boot-SPU-Reset for Missland\r\n- 651eff8f8 GameDB: Tighten DMA timing for Ski Air Mix\r\n- 37cc38f84 SPU: Add tests for reverb address wrapping\r\n- 4ca0c55fb Bus: Implement nugget/pcsx GET_RANDOM command\r\n- 7b632eec5 CDImagePBP: Refactor and fix loading issues\r\n- 46fe99443 MemoryCard: Skip redundant saves and saved messages\r\n- 315e918e0 GameDB: ResetSPUOnGameStart for Super Hero Sakusen\r\n- 0a47906d4 SPU: Read RAM to the DMA FIFO at 32 cycles/halfword\r\n- 7766b192e Add `EnableWithWidescreen` and extend \"Auto-enable PGXP patches\" to other patches (#3845)\r\n- 5d851765a Justifier: Fix IRQ lines at display edges and in borders\r\n- 79cf2b606 Justifier: Hide late IRQs from timer 0\r\n- 6ce46f655 Justifier: Remove line end and off-screen frame settings\r\n- 813643c26 GunCon: Treat the borders around the display as off-screen\r\n- ccef2fbc5 GPU: Don't round lightgun position up to the next line\r\n- b8a7c668b GunCon: Don't release a held trigger after shooting off-screen\r\n- 4c11fb688 Cheats: Enable widescreen patches with Stretch To Fill\r\n- 92c8b5512 Cheats: Hold back all overrides from patches needing more RAM/VRAM until reset\r\n- 60e78f097 Settings: Remove UsingPGXPPatches()\r\n- c8aabba9e Qt: Fix recommended value display for speaker layout\r\n- 4006a1083 Qt: Don't display PGXP warning for software renderer\r\n- 91da1086e Mips/Encoder: Fix register field for mthi/mtlo\r\n- dc98bb1d9 CPU/Recompiler: Fix lwl/lwr after a load delay from another block\r\n- 2b513cfc8 MDEC: Charge mono blocks for one block instead of six\r\n- f755b8895 MDEC: Wait for a full DMA block of mono output\r\n- 60f499b65 GameDB: Disable fast forward memory card access for Vagrant Story, increase cdromMaxReadSpeedupCycles for Discworld I/II (#3846)\r\n- f104cc680 Build: Enable whole-program vtables for LTO builds\r\n- 5e09ddb1a CPU/Recompiler: Mark base class as novtable\r\n- 5ff2d3d4c Qt: Refresh the About dialog and animate the duck\r\n- 731cffe7d CMake: Fix license file not being included\r\n- defb4a4e0 Qt: Extract text file dialog helper\r\n- 7b88d104a Misc: Only include third-party code in thirdparty.html\r\n- d42f9713a Cheats: Add dependent patches, exclusive groups and requires-restart\r\n- bd101a2ee Build: Fix ThinLTO linking on macOS\r\n- 1115271ce Qt: Minor polish to cheats/patches pages\r\n- a350e95fc Qt: Add compact mode to ToggleButton\r\n- be6843e72 Qt: Use toggle buttons in cheats page\r\n- 4e65f1d5d Data: Update SDL game controller database\r\n- 30a423a20 CPU/Recompiler: Emulate lo/hi stall after mult/div\r\n- 18d184827 GPU: Approximate drawing costs of axis-aligned quads\r\n- 8d38d72d7 GameDB: Override clock speed for Derby Stallion\r\n- 74465b633 Qt: Fix a couple of stylesheet issues\r\n- 43389254b GameDB: Remove DMA hack for Extreme Snow Break\r\n- d147703f4 System: Guard UpdateOverclock() GPU CRTC sync on not-running-events\r\n- a8e981bee System: Clear frame step request on shutdown\r\n- c1bc38d75 System: Use separate state for resetting\r\n- ae6db6604 GPU/HW: Use generated attribute names\r\n- 1e60d3a2b GPU/HW: Match PSX texture coordinate interpolation at 1x\r\n- 8add9c56d GPU/HW: Round interpolated vertex colours half up\r\n- f3c5dd54f CDROM: Use the requested LBA without waiting for the sector\r\n- 05319bf8d CDROMAsyncReader: Reuse forward and in-flight readahead sectors\r\n- ed0989856 CDImage: Track whether the image reads from a physical device\r\n- 7091e9c4c CDROM: Generate GetlocP responses during physical disc seeks\r\n- 4321cd74b CDImage: Use CDROM_SELECT_SPEED directly on Linux\r\n- abaa03075 CDImage: Remove unused SCSI speed command helpers\r\n- 6a15c42e3 CDImage: Match Windows and macOS drive speed requests to Linux\r\n- 8902e3cf3 CDROM: Add separate readahead setting for physical discs\r\n- 2aef42e89 CDROM: Re-read the disc when retrying a failed physical seek\r\n- dd9e03ff8 CDImage: Default physical drive speed to 4x\r\n- 1db0bcbd0 CDROMAsyncReader: Fix worker exiting immediately after restart\r\n- b50b7f72c CDROMAsyncReader: Only use atomics for state read without the mutex\r\n- 38a00e74b CDROMAsyncReader: Avoid unnecessary condition variable wakeups\r\n- f1891773b CDROMAsyncReader: Stop readahead between sectors for cancels and uncached reads\r\n- eabcf314b CDROMAsyncReader: Drop a seek that hasn't started when cancelling readahead\r\n- 1524396d4 CDROMAsyncReader: Don't treat restarted readahead as idle\r\n- 6d8624bcd CDROMAsyncReader: Keep uncached reads paused across a queued seek\r\n- 0c1abda57 CDROMAsyncReader: Put shared variables on their own cache line\r\n- 2adf2e817 GPU/HW: Fix MSVC truncation warning\r\n- 31f0ec42f Update duckstation-qt_es.ts (#3847)\r\n- 6ac279ed6 GameDB: Enable ResetSPUOnGameStart for GTA\r\n- 30b867eaa GameDB: ResetSPUOnGameStart for Ultraman Tiga & Ultraman Dyna\r\n- 9630c98ee Update duckstation-qt_ru.ts (#3848)",
-          "assets": [
-            {
-              "filename": "DuckStation-arm64.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-arm64.AppImage",
-              "sha256": "7c73d3931ae829b0980668a3d90e6a610325c5bdf202250c87f4cf88851e32a9"
-            },
-            {
-              "filename": "DuckStation-armhf.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-armhf.AppImage",
-              "sha256": "9e32af800a383270e3da5f0dfcd3c5b81db847698580f953efe7d980193ae2b6"
-            },
-            {
-              "filename": "duckstation-mac-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-mac-release.zip",
-              "sha256": "a1e3838cf1ded2fd5151d24cedb54bc0a56090abfe63e91493676e57cc188ee3"
-            },
-            {
-              "filename": "duckstation-windows-arm64-installer.exe",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-installer.exe",
-              "sha256": "eacd211af3118ee320caeae696c4c6083b7d6272af2ff006fae420f16c7492ef"
-            },
-            {
-              "filename": "duckstation-windows-arm64-release-symbols.7z",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release-symbols.7z",
-              "sha256": "620c3783d8d74b950175dd96df264399d3222520235dac596ea85d7cdaad278e"
-            },
-            {
-              "filename": "duckstation-windows-arm64-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release.zip",
-              "sha256": "8f5c796b0887d614207a02c5e892b23dc61f125ef5289b86411e94b77430b41e"
-            },
-            {
-              "filename": "duckstation-windows-x64-installer.exe",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-installer.exe",
-              "sha256": "80d0393d7dca64a1057f026fb7cfb6d5a4bfc0d9447fe0e453aa159d426faf92"
-            },
-            {
-              "filename": "duckstation-windows-x64-release-symbols.7z",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release-symbols.7z",
-              "sha256": "0338ab7a2767ee84e15b27ad1646df873a4c5063b35aaa5c52c00f76164cbec9"
-            },
-            {
-              "filename": "duckstation-windows-x64-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
-              "sha256": "c6053aeb3070496333321bf512e25d9c1a75094625005f904182e20053c54d84"
-            },
-            {
-              "filename": "duckstation-windows-x64-sse2-installer.exe",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-installer.exe",
-              "sha256": "719f078425664688a8c24ce1f52c007ef3c6c9c864cbb5dd749f9da14f4e28b5"
-            },
-            {
-              "filename": "duckstation-windows-x64-sse2-release-symbols.7z",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release-symbols.7z",
-              "sha256": "40d98eaeafe070cb5dd1e06475491a2ad0fed32ac176fcee01a044604cb184ef"
-            },
-            {
-              "filename": "duckstation-windows-x64-sse2-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release.zip",
-              "sha256": "9b6a9fefd3cf3ebf6505cf4facb8d0b2323c7158c1bb47c2f9f6995ba6b47401"
-            },
-            {
-              "filename": "DuckStation-x64-SSE2.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64-SSE2.AppImage",
-              "sha256": "76d7d028941b6433a4848d28fa12d50c146c60a7284f1a4e44d2226657b5664a"
-            },
-            {
-              "filename": "DuckStation-x64.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64.AppImage",
-              "sha256": "14147d0dde7634f154a5ae407f738e50e08ba6b4b6d7d374c032b9a155d5f8ef"
-            }
-          ],
-          "source_type": "github",
-          "repo_url": "https://github.com/stenzek/duckstation"
         }
       ]
     }
