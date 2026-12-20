@@ -59,7 +59,7 @@ Le fichier `config.json` permet de personnaliser l'interface web du Store sans t
 | Switch-Emu | Switch-Emu | Ryubing | v1.0 |
 | Switch-Emu | Switch-Emu | Kenji-NX | v1.0 |
 | Switch-Emu | Switch-Emu | eden-stable | v0.2.1 |
-| Switch-Emu | Switch-Emu | eden-nightly | v1797395179.3726c5790d |
+| Switch-Emu | Switch-Emu | eden-nightly | v1797714445.8aeb5cdd3d |
 
 <!-- END_APP_LIST -->
 
