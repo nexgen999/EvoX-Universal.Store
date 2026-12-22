@@ -56,7 +56,7 @@
         {
           "filename": "Ryubing",
           "url": "https://git.ryujinx.app/projects/Ryubing",
-          "sha256": "0d4b286e2e923f104a035f6e19d5980e41f25e5040fd539d5f3f0b7be66e57ce"
+          "sha256": "e74f72f2b05e1fcd2e6ec191c1c4a6ca468b4d134afdfdff09ddaddda1cb7abc"
         }
       ],
       "source_type": "forgejo",
@@ -71,7 +71,7 @@
         {
           "filename": "Kenji-NX",
           "url": "https://git.ryujinx.app/projects/Kenji-NX",
-          "sha256": "1fac2fc19561a7b93e03115d449f82396306eccec69f6eb09457573f49e46760"
+          "sha256": "e9927fe18164b6844c7d6b86512d975b9f9d7f3e0f86e9689250a28b91485c3c"
         }
       ],
       "source_type": "forgejo",
@@ -271,7 +271,7 @@
         {
           "filename": "nightly-v1797714445.8aeb5cdd3d.zip",
           "url": "https://git.eden-emu.dev/eden-ci/nightly/archive/v1797714445.8aeb5cdd3d.zip",
-          "sha256": "7192da7cb76bc4befe1d30ec66a0d86ffff39a957743dcbea4f579e2e47f7a8d"
+          "sha256": ""
         }
       ],
       "source_type": "forgejo",

@@ -1,6 +1,6 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-12-22T00:19:16.129827Z",
+  "updated_at": "2026-12-22T13:49:20.954239Z",
   "store": [
     {
       "category": "html_test",
@@ -187,7 +187,7 @@
             {
               "filename": "elf-arsenal.elf",
               "url": "https://git.etawen.dev/soniciso/elf-arsenal/releases/download/v1.6.23/elf-arsenal.elf",
-              "sha256": ""
+              "sha256": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
             }
           ],
           "source_type": "forgejo",
@@ -208,7 +208,7 @@
             {
               "filename": "emulationstation-de",
               "url": "https://gitlab.com/es-de/emulationstation-de",
-              "sha256": "e7d79d952dd08b553abbfd438fb604c30fa03d6bc221ceb88180699fcd0a1d30"
+              "sha256": "4c927b0f815f42e2196b74ab19767f4965250271c2bba1077e04604a50a8c6eb"
             }
           ],
           "source_type": "gitlab",
@@ -274,7 +274,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "0d4b286e2e923f104a035f6e19d5980e41f25e5040fd539d5f3f0b7be66e57ce"
+              "sha256": "e74f72f2b05e1fcd2e6ec191c1c4a6ca468b4d134afdfdff09ddaddda1cb7abc"
             }
           ],
           "source_type": "forgejo",
@@ -289,7 +289,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": "1fac2fc19561a7b93e03115d449f82396306eccec69f6eb09457573f49e46760"
+              "sha256": "e9927fe18164b6844c7d6b86512d975b9f9d7f3e0f86e9689250a28b91485c3c"
             }
           ],
           "source_type": "forgejo",
@@ -489,7 +489,7 @@
             {
               "filename": "nightly-v1797714445.8aeb5cdd3d.zip",
               "url": "https://git.eden-emu.dev/eden-ci/nightly/archive/v1797714445.8aeb5cdd3d.zip",
-              "sha256": "7192da7cb76bc4befe1d30ec66a0d86ffff39a957743dcbea4f579e2e47f7a8d"
+              "sha256": ""
             }
           ],
           "source_type": "forgejo",
