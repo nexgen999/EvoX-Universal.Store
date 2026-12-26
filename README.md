@@ -51,7 +51,7 @@ Le fichier `config.json` permet de personnaliser l'interface web du Store sans t
 | github_test | github_test | flycast | v2.7 |
 | github_test | github_test | flycast-dojo | dojo-7.10 |
 | github_test | github_test | duckstation | latest |
-| forgejo_test | forgejo_test | elf-arsenal | v1.6.23 |
+| forgejo_test | forgejo_test | elf-arsenal | v1.0 |
 | gitlab_test | gitlab_test | emulationstation-de | v1.0 |
 | Switch-Emu | Switch-Emu | Citron-neo_windows-nightly | v1.0 |
 | Switch-Emu | Switch-Emu | Citron-neo_android-nightly | v1.0 |

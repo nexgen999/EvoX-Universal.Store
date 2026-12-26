@@ -1,6 +1,6 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-12-26T05:30:13.953400Z",
+  "updated_at": "2026-12-26T12:46:59.694774Z",
   "store": [
     {
       "category": "html_test",
@@ -181,13 +181,13 @@
         {
           "name": "elf-arsenal",
           "description": "elf-arsenal",
-          "version": "v1.6.23",
-          "release_notes": "Firmware coverage, a PKG installer that takes links, and a download queue that\r\nstops hiding what it is doing.\r\n\r\n## PKG Installer\r\n\r\n**Install from a link.** Paste URLs one per line, or give it the address of a\r\npage that lists them — an archive.org item, an open directory index, anything\r\nthat is just anchors — and the console reads that page and hands back the .pkg\r\nlinks to pick from. Doing the fetch on the console also sidesteps the CORS\r\nrefusals a browser would hit. Links go on a queue with a single worker, since\r\ninstalls serialise down there anyway; it reports per-item state and refuses\r\nduplicates that are still pending.\r\n\r\n## Firmware coverage\r\n\r\nEvery payload is rebuilt against the current SDK, so all of them now carry the\r\nfull 3.00–13.60 dispatch. zftpd was the one that mattered: it stopped at 10.60\r\nand was reachable from the FTP daemon switch. The firmware check that catches\r\nthis now also runs on the argv spawn path, which was skipping it.\r\n\r\nThe ShellCore PPR patch gains tables for **6.50** and **10.60**, taking it to 50\r\nof 51 firmwares — only 9.05 is missing, and no image for it exists to derive one\r\nfrom. Both new tables were carried over from neighbouring firmwares rather than\r\nread off a console; `tools/verify-firmware-tables.py` checks every table against\r\na real firmware image and all 51 pass, 561 sites, nothing failing. The same tool\r\nverifies kmonitor's kernel offsets against decrypted kernels — 51 of 52.\r\n\r\n**The patcher now looks before it writes.** Each entry replaces a specific\r\ninstruction, and nothing checked that the instruction was there; an offset that\r\ndid not describe the running build was written anyway. Anything unexpected is\r\nskipped now, which is also what makes a derived table safe to ship.\r\n\r\n",
+          "version": "v1.0",
+          "release_notes": "Fichier direct",
           "assets": [
             {
-              "filename": "elf-arsenal.elf",
-              "url": "https://git.etawen.dev/soniciso/elf-arsenal/releases/download/v1.6.23/elf-arsenal.elf",
-              "sha256": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
+              "filename": "elf-arsenal",
+              "url": "https://git.etawen.dev/soniciso/elf-arsenal",
+              "sha256": ""
             }
           ],
           "source_type": "forgejo",
@@ -208,7 +208,7 @@
             {
               "filename": "emulationstation-de",
               "url": "https://gitlab.com/es-de/emulationstation-de",
-              "sha256": "6741c4a3d5c8aa53122fe0d234c28a2634b18d285e6db9a4a4c6928f5f2ec085"
+              "sha256": "25d435b0e4451efbe15bbd24be7ae329dea432937d43cb02a9e82e82b476118e"
             }
           ],
           "source_type": "gitlab",
@@ -274,7 +274,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "f6bd6b53a3c615e31b5c2e51eb04f3baf767bad62d83f1999d71a5614666c6ac"
+              "sha256": "527e7cb8b7dc0d065bb879582ede92b4898f89bc929d61698f427b543d6f2ded"
             }
           ],
           "source_type": "forgejo",
@@ -289,7 +289,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": "2a81c68bdbc89ec4ade16279bfa4352ea11a11b77aecea0c3662bcf8c19db367"
+              "sha256": "0abb8ba2f10d5572310fe223175118c5836ac7203693c3fd5750fe68f2d6e33a"
             }
           ],
           "source_type": "forgejo",
