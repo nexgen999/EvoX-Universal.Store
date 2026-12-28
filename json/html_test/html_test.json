@@ -11,7 +11,7 @@
         {
           "filename": "RetroArch-Win64-setup.exe",
           "url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe",
-          "sha256": "ad9573047cc751373302e1360e12db95cad1afd6aecdb1f58058dc005bdf65e1"
+          "sha256": "19d47ba64684d44b2f2e2327a52713846809ad980af240d36ba9e5e3dba6de43"
         }
       ],
       "source_type": "generic",
