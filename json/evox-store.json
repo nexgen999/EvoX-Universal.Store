@@ -1,6 +1,6 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-12-28T16:08:46.297297Z",
+  "updated_at": "2026-12-29T01:42:14.222598Z",
   "store": [
     {
       "category": "Switch-Emu",
@@ -60,7 +60,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "6a079b416746da8a185a83f89af0fff0856240a1684dffb7faad132164e01344"
+              "sha256": "fd6078814b7bb0c93c08246265d72c23ebb6d9a1d2dfe38b39a4b5a74e280f30"
             }
           ],
           "source_type": "forgejo",
@@ -75,7 +75,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": "1e3a244c68f8124207722510f5d1a3b6ca48d67af24bb1968b22a6a0bb9ad9fa"
+              "sha256": "431fbeccffad5e7228e0e945672cbceb58e495d196831b526c23a201ea67600d"
             }
           ],
           "source_type": "forgejo",
@@ -126,7 +126,7 @@
             {
               "filename": "elf-arsenal.elf",
               "url": "https://git.etawen.dev/soniciso/elf-arsenal/releases/download/v1.6.23/elf-arsenal.elf",
-              "sha256": "20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5"
+              "sha256": ""
             }
           ],
           "source_type": "forgejo",
@@ -147,7 +147,7 @@
             {
               "filename": "emulationstation-de",
               "url": "https://gitlab.com/es-de/emulationstation-de",
-              "sha256": "d8ba16c137dfa0a2a89ae2a5c144b3ab92baa87fa29bae49c9e59a3677c8a7e2"
+              "sha256": "b6a82341ca4068917bdd6b54efd6eade83bf3d39584155995a118ac83116dcdf"
             }
           ],
           "source_type": "gitlab",
@@ -168,7 +168,7 @@
             {
               "filename": "RetroArch-Win64-setup.exe",
               "url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe",
-              "sha256": "19d47ba64684d44b2f2e2327a52713846809ad980af240d36ba9e5e3dba6de43"
+              "sha256": "9479933c15a2756c135feb460b49420a7a175990202cd9b75d103e255fd6021e"
             }
           ],
           "source_type": "generic",
