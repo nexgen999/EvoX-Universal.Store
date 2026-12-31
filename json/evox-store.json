@@ -1,6 +1,6 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-12-31T05:54:18.983306Z",
+  "updated_at": "2026-12-31T14:14:13.083570Z",
   "store": [
     {
       "category": "html_test",
@@ -20,199 +20,6 @@
           ],
           "source_type": "generic",
           "repo_url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe"
-        }
-      ]
-    },
-    {
-      "category": "github_test",
-      "subcategory": "github_test",
-      "apps": [
-        {
-          "name": "flycast",
-          "description": "Flycast is a multi-platform Sega Dreamcast, Naomi, Naomi 2, and Atomiswave emulator",
-          "version": "v2.7",
-          "release_notes": "⚠️ Important: This release has known stability issues and regressions. Please grab the latest version from [Flycast web site](https://www.flyca.st/#download).\r\n\r\n## New features\r\n* Frame rate detection and pacing\r\n* Localization (fr, hu, jp, pt_BR, sv)\r\n* Multiscreen support for Airline Pilot, Sega Strike Fighter and Derby Owners Club\r\n* Improved modem emulation\r\n* improved DreamPicoPort and DreamPotato support by @RikkiGibson, @Tails86 and @nexus382\r\n* Android: Google Auto Backup support for VMU saves and non-volatile memory\r\n\r\n## Fixed Games\r\n* Airline Pilot (Naomi, multiscreen)\r\n* Cyber Troopers Virtual-On: Oratorio Tangram (JP, online features)\r\n* Derby Owners Club (new)\r\n* Dinosaur King (ZH, new)\r\n* DreamParaPara by @dakrk (new)\r\n* F355 Challenge (JP, online features)\r\n* Fish Life (new)\r\n* Love & Berry 3 (ZH, new)\r\n* NFL 2K1, NFL 2K2, NBA 2K1, NBA 2K2 (freeze)\r\n* Power Smash (online lag)\r\n* Rune Jade (online features)\r\n* Samba de Amigo (Naomi, inputs)\r\n* Sega Strike Fighter (Naomi, multiscreen)\r\n\r\n## New Contributors\r\n* @Windsurf7 made their first contribution in https://github.com/flyinghead/flycast/pull/2229\r\n* @Kyuyrii made their first contribution in https://github.com/flyinghead/flycast/pull/2236\r\n* @eadmaster made their first contribution in https://github.com/flyinghead/flycast/pull/2252\r\n* @PLCodingStuff made their first contribution in https://github.com/flyinghead/flycast/pull/2274\r\n* @marcgardent made their first contribution in https://github.com/flyinghead/flycast/pull/2318\r\n* @AurisDSP made their first contribution in https://github.com/flyinghead/flycast/pull/2333\r\n* @engdyn made their first contribution in https://github.com/flyinghead/flycast/pull/2383\r\n\r\n**Full Changelog**: https://github.com/flyinghead/flycast/compare/v2.6...v2.7",
-          "assets": [
-            {
-              "filename": "flycast-2.7.apk",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.apk",
-              "sha256": "1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00"
-            },
-            {
-              "filename": "flycast-2.7.appx",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.appx",
-              "sha256": "8b6f42e19577526366805c027afab2431af1a7aa71d7b068d9c7adb51441eae6"
-            },
-            {
-              "filename": "flycast-2.7.nro",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.nro",
-              "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678"
-            },
-            {
-              "filename": "flycast-macOS-2.7.zip",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-macOS-2.7.zip",
-              "sha256": "dbd59cb88f52a95ea4de90693bb4ac156530452d5457f2cc4f656fdfd242fc26"
-            },
-            {
-              "filename": "flycast-win64-2.7.zip",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-win64-2.7.zip",
-              "sha256": "7edf489ba6b3053703a18ce8233767eb71a2d89e4bda0421b312c2167a739161"
-            },
-            {
-              "filename": "flycast-x86_64-2.7.AppImage",
-              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-x86_64-2.7.AppImage",
-              "sha256": "5b9f8a636a6acb8446bc78fe96650d8cb8233ac9f8ce69665dab3f39a1cbaae1"
-            }
-          ],
-          "source_type": "github",
-          "repo_url": "https://github.com/flyinghead/flycast"
-        },
-        {
-          "name": "flycast-dojo",
-          "description": "Flycast Dojo is a fork of Flycast, a multi-platform Sega Dreamcast, Naomi and Atomiswave emulator derived from Reicast, with a focus on netplay features and replay",
-          "version": "dojo-7.10",
-          "release_notes": "Automated release with builds for Windows, Linux, and macOS.\n\n**Full Changelog**: https://github.com/blueminder/flycast-dojo/compare/dojo-7.9...dojo-7.10",
-          "assets": [
-            {
-              "filename": "flycast-dojo-linux.zip",
-              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-linux.zip",
-              "sha256": "d4cc0e6133f142cbe0a6344f92e28289226b6e246c6d1554bee734283e7ea63a"
-            },
-            {
-              "filename": "flycast-dojo-windows.zip",
-              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-windows.zip",
-              "sha256": "3877d86b5200b00992d7c95ecb2e51be23f7357b07161e5f9b52ea64b9863212"
-            },
-            {
-              "filename": "flycast.app.zip",
-              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast.app.zip",
-              "sha256": "5d9e22d2977c700fb0fee15412d023008a7aad5e17ff038277fcad5eba6023e3"
-            }
-          ],
-          "source_type": "github",
-          "repo_url": "https://github.com/blueminder/flycast-dojo"
-        },
-        {
-          "name": "duckstation",
-          "description": "DuckStation - PlayStation 1, aka. PSX Emulator",
-          "version": "latest",
-          "release_notes": "## Commits\n- Add new/edit card options to memory card settings ([Stenzek](https://github.com/stenzek/duckstation/commit/2128d22bc837b144669e31039ddf3f20018877de))\n- Show separate message when cheat search has no results ([Stenzek](https://github.com/stenzek/duckstation/commit/176ab52673b5cf17178fb3d5da86f9496b639572))\n- Fix isolation, undefined behavior and cleanup ([Stenzek](https://github.com/stenzek/duckstation/commit/04eec3123cb9d0479fc7f9d04601b98213c470aa))\n- Fix multiple issues in ToggleButton ([Stenzek](https://github.com/stenzek/duckstation/commit/32f481709a3b8ef5083d53c103dc8621d4ebc3ef))\n- Bump minimum version to 3.27 ([Stenzek](https://github.com/stenzek/duckstation/commit/2e6c185289a8d804a412588c39104c0e526633dc))\n- Don't wait for libraries before running moc and generating files ([Stenzek](https://github.com/stenzek/duckstation/commit/1e1f1d4d8382c9a9a4fd24148d2b750144704cfb))\n- Add PopupMenuBelowWidget() helper ([Stenzek](https://github.com/stenzek/duckstation/commit/a58c40786fb90a7373c7ead62da474c04c614d50))\n- Create More Options menus when clicked ([Stenzek](https://github.com/stenzek/duckstation/commit/c9024a3d2f73e256f601aa679b381ba4de6d45f2))\n- Style macro bind selection menu ([Stenzek](https://github.com/stenzek/duckstation/commit/dd82f9dc181a1d1f5e9e427f47b4a21d833d9b22))\n- Move screenshot format/quality to separate row ([Stenzek](https://github.com/stenzek/duckstation/commit/8d90496337e2e37e12fb95dd728fa585e1baae44))\n- Use smaller icon size in game properties ([Stenzek](https://github.com/stenzek/duckstation/commit/e63206a77eb649b271f63efb40be677421c658c4))\n- fbcb565: CPU/Recompiler: Fix PC after COP0 writes in branch delay slots (Stenzek)\n- Fix load delay when debug register writes switch dispatcher ([Stenzek](https://github.com/stenzek/duckstation/commit/9366b249538427bad577af24e4c30c78786cdb93))\n- a11fe2e: CPU/CodeCache: Track blocks with a list per LUT table (Stenzek)\n- Fix BD/BT on fetch bus errors in interpreter fallback ([Stenzek](https://github.com/stenzek/duckstation/commit/113720b4d4948aa7af2681f0f95760485614ccf2))\n- bce6b05: CPU/Recompiler: Check for debug dispatcher on BPC writes (Stenzek)\n- Don't count breakpoint lookups as hits ([Stenzek](https://github.com/stenzek/duckstation/commit/6e76cf4578b9fd923c28a0ea6ef353b43ac49a1c))\n- Fix address mask for breakpoints ([Stenzek](https://github.com/stenzek/duckstation/commit/343ae2e8d66bcb89c327cf22ec747b8a8cc0d738))\n- Set debugger stepping breakpoints on core thread ([Stenzek](https://github.com/stenzek/duckstation/commit/8079edc47ededb5dec6928d4b19438dee4724fc4))\n- 94db595: CPU/CachedInterpreter: Fix branches in delay slots (Stenzek)\n- Support execution breakpoints in recompiler/cached interpreter ([Stenzek](https://github.com/stenzek/duckstation/commit/64b98972862ee409dea77ee3a168dd3f4ed70095))\n- Fix async interrupt event after loading state ([Stenzek](https://github.com/stenzek/duckstation/commit/67d8c6575ad6e421ed1817a543676882903ae232))\n- Stop transfer event when loading idle state ([Stenzek](https://github.com/stenzek/duckstation/commit/09353bd0a7719153e7abde24488c6b971368400b))\n- Drop deferred frame done event when loading state ([Stenzek](https://github.com/stenzek/duckstation/commit/0cb0dae4953be1c7de1039186106e3abc2591286))\n- Save async interrupt event and already-read sector data in save states ([Stenzek](https://github.com/stenzek/duckstation/commit/1ac7e0beea0149bd829d0af9141335ca4449f054))\n- Copy arrays of numbers and enums in one go ([Stenzek](https://github.com/stenzek/duckstation/commit/6bc3c22bf8702129d696cbdbbc5f5730ae53e6ec))\n- Clear memory save states when changing CD-ROM lid state ([Stenzek](https://github.com/stenzek/duckstation/commit/820901ca5643855ffe33a1b516ece76e8405c6fa))\n- Pack state in struct ([Stenzek](https://github.com/stenzek/duckstation/commit/ae29f454738919ad45bf9291757d4a2bee379318))\n- Invalidate PGXP state on rewind state load ([Stenzek](https://github.com/stenzek/duckstation/commit/3dba948e2407660cc50f94e86b4b8361f6306b3b))\n- Use block copies for memory save states ([Stenzek](https://github.com/stenzek/duckstation/commit/e18918cd5fadb2dde4d8ac0e109b172732d5b3c2))\n- Include state in rewind and runahead ([Stenzek](https://github.com/stenzek/duckstation/commit/8ccf194bda2b89eefc2308b164a1e2044d125972))\n- Fix a couple of typos in strings ([Stenzek](https://github.com/stenzek/duckstation/commit/82baf117b6ebda372c6c574482c89e2798cf4dcb))\n- Fix settings strings not translating ([Stenzek](https://github.com/stenzek/duckstation/commit/361b8619b7dfe95ceee4fe1da56a9ed288ed22a9))\n- d2bbc15: CPU/CodeCache: Don't invalidate interpreter fallback blocks (Stenzek)\n- Only invalidate changed code pages when loading memory states ([Stenzek](https://github.com/stenzek/duckstation/commit/ddbd2dd1a9848edf2cb0fd6eaab55c8599f49943))\n- Don't disable block linking with runahead ([Stenzek](https://github.com/stenzek/duckstation/commit/44aba58078b8bb96ee825a307bddcd13db9d5549))\n- Allow up to 30 runahead frames in UI ([Stenzek](https://github.com/stenzek/duckstation/commit/51227b6c14803d7c5134ecc50caee1b6e57cf1b7))\n- Repeat ValueSelector steps while button is held ([Stenzek](https://github.com/stenzek/duckstation/commit/ff2ab33150f9866113d9b04766a957d9e68786da))\n- Use GNOME's font when system font is enabled ([Stenzek](https://github.com/stenzek/duckstation/commit/0126c1f3fbfe932fdcc134857f7bf4c1d2f694b9))\n- Remove unused libraries from cross-compiled builds ([Stenzek](https://github.com/stenzek/duckstation/commit/224e2867eb1b8c936b643050f3a00ec72d432bc7))\n- ded5da8: CPU/CodeCache: Raise compile limit for interpreter fallback (Stenzek)\n- Don't apply display offsets until game starts ([Stenzek](https://github.com/stenzek/duckstation/commit/d9c5a4acebe00666f46f5365b11058fc235aa2d7))\n- Bump to 20261227 ([Stenzek](https://github.com/stenzek/duckstation/commit/6592ba74e0f0618fcfff52813532002273f24ef7))\n- Bundle Qt Svg in cross-compiled builds ([Stenzek](https://github.com/stenzek/duckstation/commit/b2b3a1da28e5083c6b635bbc59060ad73d71fcd5))\n- Replace Dart Sass with a Python script for compiling themes ([Stenzek](https://github.com/stenzek/duckstation/commit/005b01cc3546a675895f8b7f6b5b1e4260e584e1))\n- Delete setting keys when resetting them ([Stenzek](https://github.com/stenzek/duckstation/commit/b05cecd15d518713688909c02af5012aa5bda7e0))\n- Append missing extension in save file dialogs ([Stenzek](https://github.com/stenzek/duckstation/commit/7623786f6078de4d442a9eee3ea3bba82cbbe570))\n- Fix render window size when Qt scale factor is set ([Stenzek](https://github.com/stenzek/duckstation/commit/408b5c5ef51d79711c36a840b8b1023b83b6d048))\n- Fix exit staying pending after cancelling shutdown warning ([Stenzek](https://github.com/stenzek/duckstation/commit/3467d90b0c38e4d53900382c0c08270980d712d3))\n- Add functions to relaunch and restart the application ([Stenzek](https://github.com/stenzek/duckstation/commit/bce05f6d8c67b49cfa778700d8aba17a0783680c))\n- Add UI scale option ([Stenzek](https://github.com/stenzek/duckstation/commit/02ae2aebab5010b2dd80ed3b4f5c9b2efa74321e))\n- Remove empty block in MatchTrackHashes() ([Stenzek](https://github.com/stenzek/duckstation/commit/3341021beac96ac9fb778d0f0c3138297898daf6))\n- Don't show warning icon when verified image only has a revision ([Stenzek](https://github.com/stenzek/duckstation/commit/26d90d9e9ba75822066157e3d84f8dadbb593459))\n- Make audio track verification mismatches less alarming ([Stenzek](https://github.com/stenzek/duckstation/commit/c0717c184e8d0093858a41a17f6bd2da2bec3e93))\n- Word wrap image verification summary ([Stenzek](https://github.com/stenzek/duckstation/commit/9fbf5ed28046e1d4368a6c96ebeb778697c4a5b3))\n- Don't call audio mismatches harmless if data also differs ([Stenzek](https://github.com/stenzek/duckstation/commit/ba842551c4ad1bcebdf89509d7032bcc43c207c6))\n- Improve image verification results ([Stenzek](https://github.com/stenzek/duckstation/commit/207b5262a99f24c93aaee2f015b6ee2a79de23ca))\n- Search redump.info by serial for unknown dumps ([Stenzek](https://github.com/stenzek/duckstation/commit/f4023569a98d41ccd0eadd492090eda573275ebc))\n- Fix image verification status header and dark theme colour ([Stenzek](https://github.com/stenzek/duckstation/commit/e48756a6e544bc1cc74cd8818721f95af86db9e4))\n- Restore memory cards when rewinding ([Stenzek](https://github.com/stenzek/duckstation/commit/596d82659cc9b559782d364d69eb79185bca7041))\n- Adjust max read speedup cycles in Wild Arms 2 ([Stenzek](https://github.com/stenzek/duckstation/commit/eb8e702bae167461dbae6c0a187f0dc3c38e72e9))\n- Add option to draw oversized polygons ([Stenzek](https://github.com/stenzek/duckstation/commit/13bb91ca6362d81f6b359aeeed7c252cf0d492d4))\n- Use vector compares for primitive size checks ([Stenzek](https://github.com/stenzek/duckstation/commit/6f4f632fb3f1d40ddd52b54d2cbbcbe4fba42689))\n- Add OverrideCDROMMaxReadSpeedupCycles flag ([Stenzek](https://github.com/stenzek/duckstation/commit/d6df1b2fcd1844a91a02a4b45ebe3c461a92d10f))\n- Limit CD-ROM max seek/read speedup cycles ([Stenzek](https://github.com/stenzek/duckstation/commit/41e38ee9642bbcb18fb1a47d11cf27b13b767c76))\n- Add script to wrap RAM dumps in a PS-X EXE ([Stenzek](https://github.com/stenzek/duckstation/commit/f09ab7c44f70d7e3318a8c0c2479f25eccf3b0f3))\n- f49bdc5: CPU/PGXP: Keep fractions when changing unused bits of packed coordinates (Stenzek)\n- 2f85e17: CPU/PGXP: Drop depth when ANDI masks out part of a coordinate (Stenzek)\n- d02eb6c: CPU/PGXP: Keep fractions in the lower half in MULT/MULTU (Stenzek)\n- 52e3db4: CPU/PGXP: Don't wrap values just below zero in DIV/DIVU (Stenzek)\n- c517043: CPU/PGXP: Keep fractions when only the low half shifts down to sign bits (Stenzek)\n- 77c8a32: CPU/PGXP: Follow the sign of the precise value in SRA/SRL (Stenzek)\n- 1bbabeb: CPU/PGXP: Don't take cleared clip flags for the remainder of Y (Stenzek)\n- 3cb3991: CPU/PGXP: Keep fractions when clearing the lowest bits before halving (Stenzek)\n- Add option to change disc after a specified frame ([Stenzek](https://github.com/stenzek/duckstation/commit/bd3bbe3c65a6aa9bac53708344373df2d2384475))\n- Don't report motor on until spin-up completes for MotorOn ([Stenzek](https://github.com/stenzek/duckstation/commit/0f5548da62306fb0d9544d21bc5950ac99fcccc7))\n- 1c61006: CPU/PGXP: Add build options for tracing and lookup markers (Stenzek)\n- 6cf9afb: CPU/PGXP: Fix borrow in SRA/SRL with a native upper half (Stenzek)\n- Allow patches with only setting overrides ([Stenzek](https://github.com/stenzek/duckstation/commit/c3ff23e7ff1c25c63137e460588d769798b8d44a))\n- f47f133: CPU/CodeCache: Use ordered map for block links (Stenzek)\n- d6d22c7: CPU/CodeCache: Only visit links in range when resetting RAM dispatch (Stenzek)\n- 562fce1: CPU/PGXP: Keep fractions when SLL removes flags above a vertex (Stenzek)\n- Disable FF while loading for Vagrant Story, increase MaxReadSpeedupCycles for Street Fighter Alpha 3 (#3859) [#3859](https://github.com/stenzek/duckstation/pull/3859) ([bl@ck_m@ge](https://github.com/stenzek/duckstation/commit/e8ee71246760958af25e6aa7687f5181c66fc50b))\n- 4ac6f29: CPU/PGXP: Drop fractions for SRA above 16 without depth (Stenzek)\n- Track CLUT colors 0-15 and 16-255 separately ([Stenzek](https://github.com/stenzek/duckstation/commit/7e5daf7d71e323c2bcec4803ecfc1b89834f3433))\n- Don't invalidate CLUT on GP1(01h) ([Stenzek](https://github.com/stenzek/duckstation/commit/f2a977c0f47b03553c5108cc6e270d8a032bb284))\n- Use measured CLUT load times ([Stenzek](https://github.com/stenzek/duckstation/commit/44f68a0d4b2d5faf823eb717faf967db66ecc552))\n- 904dc7d: GPU/SW: Pack rasterizer state in struct (Stenzek)\n- af7f316: GPU/SW: Add optional texture cache emulation (Stenzek)\n- Enable software tex cache for F1 Championship Season 2000 ([Stenzek](https://github.com/stenzek/duckstation/commit/37913c86ed3894aaba5ba0170739e17d0e49ebf0))\n- Add option to immediately apply require-restart patches ([Stenzek](https://github.com/stenzek/duckstation/commit/cd07dfb12f76de5ffb3d6f8f4b7f1a4adea7badb))\n- Update translation strings ([Stenzek](https://github.com/stenzek/duckstation/commit/7bb58f6f2d8611c245cbf02a1313f16e12c9903b))\n- c3d9e03: Update duckstation-qt_ru.ts (#3860) (bl@ck_m@ge) [#3860](https://github.com/stenzek/duckstation/pull/3860)",
-          "assets": [
-            {
-              "filename": "DuckStation-arm64.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-arm64.AppImage",
-              "sha256": "82166afe774ea9d5c2730a102155c0c87313b97a4ac04647e3ce3bbf235f045f"
-            },
-            {
-              "filename": "DuckStation-armhf.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-armhf.AppImage",
-              "sha256": "92b75414c80a373f3c6c7c742c3c73e9476ed89891807acab983b7c9996350e4"
-            },
-            {
-              "filename": "duckstation-mac-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-mac-release.zip",
-              "sha256": "04219008ead0e2f69f7cb7fcb570df839452b6e8f2507d81d354b71c8ad8c69a"
-            },
-            {
-              "filename": "duckstation-windows-arm64-installer.exe",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-installer.exe",
-              "sha256": "4c647b6dbf9c4424713ace6116d73a287e0a6bd238578eb3fcbe87919d77d9af"
-            },
-            {
-              "filename": "duckstation-windows-arm64-release-symbols.7z",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release-symbols.7z",
-              "sha256": "2b47d60d452ca1a7f4c5ab0af2fbce0a04bd780bbba14a898d71b57f507953cb"
-            },
-            {
-              "filename": "duckstation-windows-arm64-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release.zip",
-              "sha256": "6e0ed8a3ef8e118ddabf2f5537398a257682a8b0682f3dfc1768f259e4539bb8"
-            },
-            {
-              "filename": "duckstation-windows-x64-installer.exe",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-installer.exe",
-              "sha256": "1b620b9b72d52ed378e72db01e445467797e48b61929715d948456ef03317dc8"
-            },
-            {
-              "filename": "duckstation-windows-x64-release-symbols.7z",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release-symbols.7z",
-              "sha256": "991bd61b3a63628c77c9481e418039407314d28cc4e93b4bebd44c7614ac33c5"
-            },
-            {
-              "filename": "duckstation-windows-x64-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
-              "sha256": "7b3dba0d8a335329ea61ac8d045a6d63a6eeeb3768cc23519a0726b13f8bbd1c"
-            },
-            {
-              "filename": "duckstation-windows-x64-sse2-installer.exe",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-installer.exe",
-              "sha256": "c92694b7a2c55b57f0fabc0f0b75882c48b759d971a14fdadb49b2a9db0425df"
-            },
-            {
-              "filename": "duckstation-windows-x64-sse2-release-symbols.7z",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release-symbols.7z",
-              "sha256": "de4334c82de7351612c88c4b90a367477281877090d833e3a2a38c87ab416bfe"
-            },
-            {
-              "filename": "duckstation-windows-x64-sse2-release.zip",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release.zip",
-              "sha256": "5433490e3632f4244d6a9737d326f2c2e90bfe04c51159a897322467606427dc"
-            },
-            {
-              "filename": "DuckStation-x64-SSE2.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64-SSE2.AppImage",
-              "sha256": "3c343fdac96c59f461bc440b4902c165fcd7731ea13f2c2ce46e5ae162a26cfc"
-            },
-            {
-              "filename": "DuckStation-x64.AppImage",
-              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64.AppImage",
-              "sha256": "817e9a1d6daa2398d0ad8ec99d9185c1a17790c187f219778457d755369e5cf5"
-            }
-          ],
-          "source_type": "github",
-          "repo_url": "https://github.com/stenzek/duckstation"
-        }
-      ]
-    },
-    {
-      "category": "forgejo_test",
-      "subcategory": "forgejo_test",
-      "apps": [
-        {
-          "name": "elf-arsenal",
-          "description": "elf-arsenal",
-          "version": "v1.0",
-          "release_notes": "Fichier direct",
-          "assets": [
-            {
-              "filename": "elf-arsenal",
-              "url": "https://git.etawen.dev/soniciso/elf-arsenal",
-              "sha256": ""
-            }
-          ],
-          "source_type": "forgejo",
-          "repo_url": "https://git.etawen.dev/soniciso/elf-arsenal"
-        }
-      ]
-    },
-    {
-      "category": "gitlab_test",
-      "subcategory": "gitlab_test",
-      "apps": [
-        {
-          "name": "emulationstation-de",
-          "description": "ES-DE",
-          "version": "v1.0",
-          "release_notes": "Fichier direct",
-          "assets": [
-            {
-              "filename": "emulationstation-de",
-              "url": "https://gitlab.com/es-de/emulationstation-de",
-              "sha256": "d33f2c46b4518534aae0718c4705ba4eb63c288eb3c3e32323c45d207651e163"
-            }
-          ],
-          "source_type": "gitlab",
-          "repo_url": "https://gitlab.com/es-de/emulationstation-de"
         }
       ]
     },
@@ -274,7 +81,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "80581a949c925d9c31c138a024a6ca0162c4fd7b4304755fb358edb9da4bf067"
+              "sha256": "11c144b5944c1cf49e9697d78d01cf728a90eb477df35b2eb10f795417ab3d4d"
             }
           ],
           "source_type": "forgejo",
@@ -289,7 +96,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": "ea02c722a7cf492c201381f0975fd7620663fcf64209b058811076d4c87acfb9"
+              "sha256": ""
             }
           ],
           "source_type": "forgejo",
@@ -494,6 +301,199 @@
           ],
           "source_type": "forgejo",
           "repo_url": "https://git.eden-emu.dev/eden-ci/nightly"
+        }
+      ]
+    },
+    {
+      "category": "gitlab_test",
+      "subcategory": "gitlab_test",
+      "apps": [
+        {
+          "name": "emulationstation-de",
+          "description": "ES-DE",
+          "version": "v1.0",
+          "release_notes": "Fichier direct",
+          "assets": [
+            {
+              "filename": "emulationstation-de",
+              "url": "https://gitlab.com/es-de/emulationstation-de",
+              "sha256": "0d55fa9cddf9e1facdcf350cc8d601444a8f2a58d0c3e8e470394e0eda8f9be2"
+            }
+          ],
+          "source_type": "gitlab",
+          "repo_url": "https://gitlab.com/es-de/emulationstation-de"
+        }
+      ]
+    },
+    {
+      "category": "forgejo_test",
+      "subcategory": "forgejo_test",
+      "apps": [
+        {
+          "name": "elf-arsenal",
+          "description": "elf-arsenal",
+          "version": "v1.0",
+          "release_notes": "Fichier direct",
+          "assets": [
+            {
+              "filename": "elf-arsenal",
+              "url": "https://git.etawen.dev/soniciso/elf-arsenal",
+              "sha256": ""
+            }
+          ],
+          "source_type": "forgejo",
+          "repo_url": "https://git.etawen.dev/soniciso/elf-arsenal"
+        }
+      ]
+    },
+    {
+      "category": "github_test",
+      "subcategory": "github_test",
+      "apps": [
+        {
+          "name": "flycast",
+          "description": "Flycast is a multi-platform Sega Dreamcast, Naomi, Naomi 2, and Atomiswave emulator",
+          "version": "v2.7",
+          "release_notes": "⚠️ Important: This release has known stability issues and regressions. Please grab the latest version from [Flycast web site](https://www.flyca.st/#download).\r\n\r\n## New features\r\n* Frame rate detection and pacing\r\n* Localization (fr, hu, jp, pt_BR, sv)\r\n* Multiscreen support for Airline Pilot, Sega Strike Fighter and Derby Owners Club\r\n* Improved modem emulation\r\n* improved DreamPicoPort and DreamPotato support by @RikkiGibson, @Tails86 and @nexus382\r\n* Android: Google Auto Backup support for VMU saves and non-volatile memory\r\n\r\n## Fixed Games\r\n* Airline Pilot (Naomi, multiscreen)\r\n* Cyber Troopers Virtual-On: Oratorio Tangram (JP, online features)\r\n* Derby Owners Club (new)\r\n* Dinosaur King (ZH, new)\r\n* DreamParaPara by @dakrk (new)\r\n* F355 Challenge (JP, online features)\r\n* Fish Life (new)\r\n* Love & Berry 3 (ZH, new)\r\n* NFL 2K1, NFL 2K2, NBA 2K1, NBA 2K2 (freeze)\r\n* Power Smash (online lag)\r\n* Rune Jade (online features)\r\n* Samba de Amigo (Naomi, inputs)\r\n* Sega Strike Fighter (Naomi, multiscreen)\r\n\r\n## New Contributors\r\n* @Windsurf7 made their first contribution in https://github.com/flyinghead/flycast/pull/2229\r\n* @Kyuyrii made their first contribution in https://github.com/flyinghead/flycast/pull/2236\r\n* @eadmaster made their first contribution in https://github.com/flyinghead/flycast/pull/2252\r\n* @PLCodingStuff made their first contribution in https://github.com/flyinghead/flycast/pull/2274\r\n* @marcgardent made their first contribution in https://github.com/flyinghead/flycast/pull/2318\r\n* @AurisDSP made their first contribution in https://github.com/flyinghead/flycast/pull/2333\r\n* @engdyn made their first contribution in https://github.com/flyinghead/flycast/pull/2383\r\n\r\n**Full Changelog**: https://github.com/flyinghead/flycast/compare/v2.6...v2.7",
+          "assets": [
+            {
+              "filename": "flycast-2.7.apk",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.apk",
+              "sha256": "1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00"
+            },
+            {
+              "filename": "flycast-2.7.appx",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.appx",
+              "sha256": "8b6f42e19577526366805c027afab2431af1a7aa71d7b068d9c7adb51441eae6"
+            },
+            {
+              "filename": "flycast-2.7.nro",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.nro",
+              "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678"
+            },
+            {
+              "filename": "flycast-macOS-2.7.zip",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-macOS-2.7.zip",
+              "sha256": "dbd59cb88f52a95ea4de90693bb4ac156530452d5457f2cc4f656fdfd242fc26"
+            },
+            {
+              "filename": "flycast-win64-2.7.zip",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-win64-2.7.zip",
+              "sha256": "7edf489ba6b3053703a18ce8233767eb71a2d89e4bda0421b312c2167a739161"
+            },
+            {
+              "filename": "flycast-x86_64-2.7.AppImage",
+              "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-x86_64-2.7.AppImage",
+              "sha256": "5b9f8a636a6acb8446bc78fe96650d8cb8233ac9f8ce69665dab3f39a1cbaae1"
+            }
+          ],
+          "source_type": "github",
+          "repo_url": "https://github.com/flyinghead/flycast"
+        },
+        {
+          "name": "flycast-dojo",
+          "description": "Flycast Dojo is a fork of Flycast, a multi-platform Sega Dreamcast, Naomi and Atomiswave emulator derived from Reicast, with a focus on netplay features and replay",
+          "version": "dojo-7.10",
+          "release_notes": "Automated release with builds for Windows, Linux, and macOS.\n\n**Full Changelog**: https://github.com/blueminder/flycast-dojo/compare/dojo-7.9...dojo-7.10",
+          "assets": [
+            {
+              "filename": "flycast-dojo-linux.zip",
+              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-linux.zip",
+              "sha256": "d4cc0e6133f142cbe0a6344f92e28289226b6e246c6d1554bee734283e7ea63a"
+            },
+            {
+              "filename": "flycast-dojo-windows.zip",
+              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast-dojo-windows.zip",
+              "sha256": "3877d86b5200b00992d7c95ecb2e51be23f7357b07161e5f9b52ea64b9863212"
+            },
+            {
+              "filename": "flycast.app.zip",
+              "url": "https://github.com/blueminder/flycast-dojo/releases/download/dojo-7.10/flycast.app.zip",
+              "sha256": "5d9e22d2977c700fb0fee15412d023008a7aad5e17ff038277fcad5eba6023e3"
+            }
+          ],
+          "source_type": "github",
+          "repo_url": "https://github.com/blueminder/flycast-dojo"
+        },
+        {
+          "name": "duckstation",
+          "description": "DuckStation - PlayStation 1, aka. PSX Emulator",
+          "version": "latest",
+          "release_notes": "## Commits\r\n- 2128d22bc Qt: Add new/edit card options to memory card settings\r\n- 176ab5267 Qt: Show separate message when cheat search has no results\r\n- 04eec3123 Tests: Fix isolation, undefined behavior and cleanup\r\n- 32f481709 Qt: Fix multiple issues in ToggleButton\r\n- 2e6c18528 CMake: Bump minimum version to 3.27\r\n- 1e1f1d4d8 CMake: Don't wait for libraries before running moc and generating files\r\n- a58c40786 Qt: Add PopupMenuBelowWidget() helper\r\n- c9024a3d2 Qt: Create More Options menus when clicked\r\n- dd82f9dc1 Qt: Style macro bind selection menu\r\n- 8d9049633 Qt: Move screenshot format/quality to separate row\r\n- e63206a77 Qt: Use smaller icon size in game properties\r\n- fbcb56544 CPU/Recompiler: Fix PC after COP0 writes in branch delay slots\r\n- 9366b2495 CPU: Fix load delay when debug register writes switch dispatcher\r\n- a11fe2e28 CPU/CodeCache: Track blocks with a list per LUT table\r\n- 113720b4d CPU: Fix BD/BT on fetch bus errors in interpreter fallback\r\n- bce6b0585 CPU/Recompiler: Check for debug dispatcher on BPC writes\r\n- 6e76cf457 CPU: Don't count breakpoint lookups as hits\r\n- 343ae2e8d CPU: Fix address mask for breakpoints\r\n- 8079edc47 Qt: Set debugger stepping breakpoints on core thread\r\n- 94db595d8 CPU/CachedInterpreter: Fix branches in delay slots\r\n- 64b989728 CPU: Support execution breakpoints in recompiler/cached interpreter\r\n- 67d8c6575 CDROM: Fix async interrupt event after loading state\r\n- 09353bd0a Pad: Stop transfer event when loading idle state\r\n- 0cb0dae49 GPU: Drop deferred frame done event when loading state\r\n- 1ac7e0bee CDROM: Save async interrupt event and already-read sector data in save states\r\n- 6bc3c22bf StateWrapper: Copy arrays of numbers and enums in one go\r\n- 820901ca5 System: Clear memory save states when changing CD-ROM lid state\r\n- ae29f4547 InterruptController: Pack state in struct\r\n- 3dba948e2 System: Invalidate PGXP state on rewind state load\r\n- e18918cd5 System: Use block copies for memory save states\r\n- 8ccf194bd PIO: Include state in rewind and runahead\r\n- 82baf117b Qt: Fix a couple of typos in strings\r\n- 361b8619b NeGconRumble: Fix settings strings not translating\r\n- d2bbc1535 CPU/CodeCache: Don't invalidate interpreter fallback blocks\r\n- ddbd2dd1a System: Only invalidate changed code pages when loading memory states\r\n- 44aba5807 Settings: Don't disable block linking with runahead\r\n- 51227b6c1 Settings: Allow up to 30 runahead frames in UI\r\n- ff2ab3315 Qt: Repeat ValueSelector steps while button is held\r\n- 0126c1f3f Qt: Use GNOME's font when system font is enabled\r\n- 224e2867e AppImage: Remove unused libraries from cross-compiled builds\r\n- ded5da805 CPU/CodeCache: Raise compile limit for interpreter fallback\r\n- d9c5a4ace GPU: Don't apply display offsets until game starts\r\n- 6592ba74e Deps: Bump to 20261227\r\n- b2b3a1da2 AppImage: Bundle Qt Svg in cross-compiled builds\r\n- 005b01cc3 Qt: Replace Dart Sass with a Python script for compiling themes\r\n- b05cecd15 Qt: Delete setting keys when resetting them\r\n- 7623786f6 Qt: Append missing extension in save file dialogs\r\n- 408b5c5ef Qt: Fix render window size when Qt scale factor is set\r\n- 3467d90b0 Qt: Fix exit staying pending after cancelling shutdown warning\r\n- bce05f6d8 Qt: Add functions to relaunch and restart the application\r\n- 02ae2aeba Qt: Add UI scale option\r\n- 3341021be GameDatabase: Remove empty block in MatchTrackHashes()\r\n- 26d90d9e9 Qt: Don't show warning icon when verified image only has a revision\r\n- c0717c184 Qt: Make audio track verification mismatches less alarming\r\n- 9fbf5ed28 Qt: Word wrap image verification summary\r\n- ba842551c GameDatabase: Don't call audio mismatches harmless if data also differs\r\n- 207b5262a GameDatabase: Improve image verification results\r\n- f4023569a Qt: Search redump.info by serial for unknown dumps\r\n- e48756a6e Qt: Fix image verification status header and dark theme colour\r\n- 596d82659 Pad: Restore memory cards when rewinding\r\n- eb8e702ba GameDB: Adjust max read speedup cycles in Wild Arms 2\r\n- 13bb91ca6 GPU: Add option to draw oversized polygons\r\n- 6f4f632fb GPU: Use vector compares for primitive size checks\r\n- d6df1b2fc Cheats: Add OverrideCDROMMaxReadSpeedupCycles flag\r\n- 41e38ee96 Settings: Limit CD-ROM max seek/read speedup cycles\r\n- f09ab7c44 Scripts: Add script to wrap RAM dumps in a PS-X EXE\r\n- f49bdc554 CPU/PGXP: Keep fractions when changing unused bits of packed coordinates\r\n- 2f85e179a CPU/PGXP: Drop depth when ANDI masks out part of a coordinate\r\n- d02eb6c9e CPU/PGXP: Keep fractions in the lower half in MULT/MULTU\r\n- 52e3db407 CPU/PGXP: Don't wrap values just below zero in DIV/DIVU\r\n- c51704328 CPU/PGXP: Keep fractions when only the low half shifts down to sign bits\r\n- 77c8a3272 CPU/PGXP: Follow the sign of the precise value in SRA/SRL\r\n- 1bbabeb46 CPU/PGXP: Don't take cleared clip flags for the remainder of Y\r\n- 3cb39917d CPU/PGXP: Keep fractions when clearing the lowest bits before halving\r\n- bd3bbe3c6 RegTest: Add option to change disc after a specified frame\r\n- 0f5548da6 CDROM: Don't report motor on until spin-up completes for MotorOn\r\n- 1c610060e CPU/PGXP: Add build options for tracing and lookup markers\r\n- 6cf9afb51 CPU/PGXP: Fix borrow in SRA/SRL with a native upper half\r\n- c3ff23e7f Cheats: Allow patches with only setting overrides\r\n- f47f13313 CPU/CodeCache: Use ordered map for block links\r\n- d6d22c75a CPU/CodeCache: Only visit links in range when resetting RAM dispatch\r\n- 562fce106 CPU/PGXP: Keep fractions when SLL removes flags above a vertex\r\n- e8ee71246 GameDB: Disable FF while loading for Vagrant Story, increase MaxReadSpeedupCycles for Street Fighter Alpha 3 (#3859)\r\n- 4ac6f29ad CPU/PGXP: Drop fractions for SRA above 16 without depth\r\n- 7e5daf7d7 GPU: Track CLUT colors 0-15 and 16-255 separately\r\n- f2a977c0f GPU: Don't invalidate CLUT on GP1(01h)\r\n- 44f68a0d4 GPU: Use measured CLUT load times\r\n- 904dc7d0c GPU/SW: Pack rasterizer state in struct\r\n- af7f31619 GPU/SW: Add optional texture cache emulation\r\n- 37913c86e GameDB: Enable software tex cache for F1 Championship Season 2000\r\n- cd07dfb12 Settings: Add option to immediately apply require-restart patches\r\n- 7bb58f6f2 Android: Update translation strings\r\n- c3d9e030c Update duckstation-qt_ru.ts (#3860)",
+          "assets": [
+            {
+              "filename": "DuckStation-arm64.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-arm64.AppImage",
+              "sha256": "82166afe774ea9d5c2730a102155c0c87313b97a4ac04647e3ce3bbf235f045f"
+            },
+            {
+              "filename": "DuckStation-armhf.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-armhf.AppImage",
+              "sha256": "92b75414c80a373f3c6c7c742c3c73e9476ed89891807acab983b7c9996350e4"
+            },
+            {
+              "filename": "duckstation-mac-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-mac-release.zip",
+              "sha256": "04219008ead0e2f69f7cb7fcb570df839452b6e8f2507d81d354b71c8ad8c69a"
+            },
+            {
+              "filename": "duckstation-windows-arm64-installer.exe",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-installer.exe",
+              "sha256": "4c647b6dbf9c4424713ace6116d73a287e0a6bd238578eb3fcbe87919d77d9af"
+            },
+            {
+              "filename": "duckstation-windows-arm64-release-symbols.7z",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release-symbols.7z",
+              "sha256": "2b47d60d452ca1a7f4c5ab0af2fbce0a04bd780bbba14a898d71b57f507953cb"
+            },
+            {
+              "filename": "duckstation-windows-arm64-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-arm64-release.zip",
+              "sha256": "6e0ed8a3ef8e118ddabf2f5537398a257682a8b0682f3dfc1768f259e4539bb8"
+            },
+            {
+              "filename": "duckstation-windows-x64-installer.exe",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-installer.exe",
+              "sha256": "1b620b9b72d52ed378e72db01e445467797e48b61929715d948456ef03317dc8"
+            },
+            {
+              "filename": "duckstation-windows-x64-release-symbols.7z",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release-symbols.7z",
+              "sha256": "991bd61b3a63628c77c9481e418039407314d28cc4e93b4bebd44c7614ac33c5"
+            },
+            {
+              "filename": "duckstation-windows-x64-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
+              "sha256": "7b3dba0d8a335329ea61ac8d045a6d63a6eeeb3768cc23519a0726b13f8bbd1c"
+            },
+            {
+              "filename": "duckstation-windows-x64-sse2-installer.exe",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-installer.exe",
+              "sha256": "c92694b7a2c55b57f0fabc0f0b75882c48b759d971a14fdadb49b2a9db0425df"
+            },
+            {
+              "filename": "duckstation-windows-x64-sse2-release-symbols.7z",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release-symbols.7z",
+              "sha256": "de4334c82de7351612c88c4b90a367477281877090d833e3a2a38c87ab416bfe"
+            },
+            {
+              "filename": "duckstation-windows-x64-sse2-release.zip",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-sse2-release.zip",
+              "sha256": "5433490e3632f4244d6a9737d326f2c2e90bfe04c51159a897322467606427dc"
+            },
+            {
+              "filename": "DuckStation-x64-SSE2.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64-SSE2.AppImage",
+              "sha256": "3c343fdac96c59f461bc440b4902c165fcd7731ea13f2c2ce46e5ae162a26cfc"
+            },
+            {
+              "filename": "DuckStation-x64.AppImage",
+              "url": "https://github.com/stenzek/duckstation/releases/download/latest/DuckStation-x64.AppImage",
+              "sha256": "817e9a1d6daa2398d0ad8ec99d9185c1a17790c187f219778457d755369e5cf5"
+            }
+          ],
+          "source_type": "github",
+          "repo_url": "https://github.com/stenzek/duckstation"
         }
       ]
     }
