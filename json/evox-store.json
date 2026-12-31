@@ -1,6 +1,6 @@
 {
   "name": "EvoX Universal Store",
-  "updated_at": "2026-12-31T14:14:13.083570Z",
+  "updated_at": "2026-12-31T23:22:12.180576Z",
   "store": [
     {
       "category": "html_test",
@@ -15,7 +15,7 @@
             {
               "filename": "RetroArch-Win64-setup.exe",
               "url": "https://buildbot.libretro.com/nightly/windows/x86_64/RetroArch-Win64-setup.exe",
-              "sha256": "b19b11f13842ffa95e9d1602f2a95c1735f69eca796c975330066cb79149fbc3"
+              "sha256": "4a0c31cd51bd7b6b71360658cf1f9221f86bb813631d6106804596bffaef4202"
             }
           ],
           "source_type": "generic",
@@ -81,7 +81,7 @@
             {
               "filename": "Ryubing",
               "url": "https://git.ryujinx.app/projects/Ryubing",
-              "sha256": "11c144b5944c1cf49e9697d78d01cf728a90eb477df35b2eb10f795417ab3d4d"
+              "sha256": "2d92c327f42ac4b6f1628303b5ab27156ffd83565c8cbf416b7f64ec80d8c59c"
             }
           ],
           "source_type": "forgejo",
@@ -96,7 +96,7 @@
             {
               "filename": "Kenji-NX",
               "url": "https://git.ryujinx.app/projects/Kenji-NX",
-              "sha256": ""
+              "sha256": "d9fb04c20ef8fb933fd5e4258b2f370ea90eca30b95466a475522af5154e2f40"
             }
           ],
           "source_type": "forgejo",
@@ -317,7 +317,7 @@
             {
               "filename": "emulationstation-de",
               "url": "https://gitlab.com/es-de/emulationstation-de",
-              "sha256": "0d55fa9cddf9e1facdcf350cc8d601444a8f2a58d0c3e8e470394e0eda8f9be2"
+              "sha256": "d4bbe2a8efa8a07905f5a3e0fa8d276c0fdab31c133ab1c34b7d78cf7c3d591c"
             }
           ],
           "source_type": "gitlab",
